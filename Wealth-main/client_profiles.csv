@@ -1,0 +1,1001 @@
+client_id,age,annual_income,portfolio_value,risk_profile,occupation,investment_goal,years_to_retirement,liquidity_needs,tax_bracket,loss_aversion_score,rebalance_frequency_months,has_advisor,years_investing,num_previous_accounts,married,num_dependents
+CL0001,63,45473.4,302101.91,Moderate,Doctor,Retirement,2,Medium,Low,5.01,6,True,24,1,False,0
+CL0002,26,67275.25,187511.14,Conservative,Lawyer,Wealth Growth,39,High,Low,6.56,3,True,6,2,True,0
+CL0003,71,28619.26,969346.25,Very Aggressive,Business Owner,Wealth Growth,0,Low,Low,8.74,6,True,39,0,False,0
+CL0004,38,44350.23,507335.49,Conservative,Doctor,Estate Planning,27,Medium,Low,4.96,6,False,8,0,False,0
+CL0005,64,47888.43,1013672.02,Conservative,Analyst,Retirement,1,Medium,Low,1.28,3,False,34,3,False,0
+CL0006,64,75856.34,358982.43,Moderate,Manager,Education Fund,1,Medium,Low,9.69,12,True,29,1,False,0
+CL0007,48,27404.61,62645.23,Conservative,Engineer,Retirement,17,Low,Low,7.4,6,False,5,5,True,2
+CL0008,46,57756.72,542660.67,Conservative,Doctor,Wealth Growth,19,Medium,Low,7.85,3,True,14,2,True,0
+CL0009,56,29455.17,568632.67,Moderate,Business Owner,Home Purchase,9,High,Low,3.24,1,True,29,1,True,0
+CL0010,26,28753.54,475040.51,Moderate,Manager,Retirement,39,Low,Low,2.97,12,False,6,1,True,1
+CL0011,51,113194.95,114652.01,Aggressive,Analyst,Wealth Growth,14,Low,Medium,5.6,1,True,31,0,True,1
+CL0012,56,21040.41,741543.15,Conservative,Analyst,Education Fund,9,Low,Low,3.22,6,True,36,1,False,1
+CL0013,61,111135.79,29384.58,Moderate,Business Owner,Education Fund,4,Medium,Medium,5.03,3,True,4,0,True,0
+CL0014,41,40098.17,856679.26,Moderate,Manager,Income Generation,24,Medium,Low,5.82,12,False,9,1,True,2
+CL0015,27,45794.53,606727.25,Conservative,Engineer,Wealth Growth,38,High,Low,4.58,6,False,1,2,True,1
+CL0016,40,67085.95,781188.15,Aggressive,Executive,Income Generation,25,Low,Low,1.84,12,True,20,2,False,4
+CL0017,32,82994.05,611227.77,Aggressive,Lawyer,Wealth Growth,33,Low,Medium,9.46,1,True,12,3,True,1
+CL0018,32,74031.29,503149.54,Aggressive,Business Owner,Income Generation,33,Low,Low,4.31,6,True,12,5,False,1
+CL0019,72,35050.8,290386.16,Aggressive,Doctor,Retirement,0,High,Low,9.23,6,False,37,5,True,0
+CL0020,47,56635.88,19952.64,Moderate,Executive,Retirement,18,Low,Low,8.6,6,True,24,2,True,0
+CL0021,50,92616.59,585041.61,Aggressive,Retired,Income Generation,15,Low,Medium,3.64,6,True,25,1,True,1
+CL0022,32,96471.3,355638.31,Very Aggressive,Manager,Income Generation,33,Low,Medium,4.38,3,True,12,1,False,2
+CL0023,66,47289.05,601234.74,Conservative,Engineer,Estate Planning,0,Medium,Low,7.93,12,False,39,0,True,0
+CL0024,54,174900.42,348259.38,Aggressive,Consultant,Home Purchase,11,High,Medium,5.65,3,True,19,1,True,3
+CL0025,25,27600.4,107822.88,Conservative,Doctor,Education Fund,40,Low,Low,9.41,1,False,5,3,False,0
+CL0026,46,74750.39,412322.41,Moderate,Doctor,Home Purchase,19,Low,Low,5.42,6,True,26,1,False,1
+CL0027,34,61651.6,2723957.42,Very Aggressive,Lawyer,Estate Planning,31,Medium,Low,2.47,12,False,2,0,False,2
+CL0028,57,173948.87,15638.56,Very Aggressive,Manager,Income Generation,8,Low,Medium,9.65,3,True,29,0,True,0
+CL0029,74,46947.42,208797.03,Conservative,Manager,Wealth Growth,0,High,Low,1.21,3,True,7,0,False,0
+CL0030,69,74931.1,148082.08,Moderate,Doctor,Retirement,0,Low,Low,6.12,6,False,36,2,False,0
+CL0031,61,87749.3,42898.98,Moderate,Business Owner,Income Generation,4,Low,Medium,4.4,1,True,25,2,True,0
+CL0032,65,48744.84,530103.87,Very Aggressive,Doctor,Wealth Growth,0,Medium,Low,5.34,3,False,5,1,False,0
+CL0033,60,148276.39,264474.33,Very Aggressive,Doctor,Education Fund,5,Medium,Medium,8.53,1,True,7,1,True,0
+CL0034,51,47310.18,215014.32,Conservative,Lawyer,Education Fund,14,High,Low,4.37,1,False,17,4,False,1
+CL0035,50,41682.35,17138.21,Moderate,Retired,Wealth Growth,15,Low,Low,6.14,12,True,30,4,False,0
+CL0036,30,23193.48,334005.25,Conservative,Retired,Income Generation,35,High,Low,9.27,12,True,10,0,True,0
+CL0037,39,175710.18,64807.91,Aggressive,Business Owner,Estate Planning,26,High,Medium,1.41,12,False,16,3,True,1
+CL0038,74,40170.27,32682.21,Conservative,Lawyer,Estate Planning,0,Low,Low,1.29,1,True,20,2,True,0
+CL0039,30,30942.42,1465563.72,Very Aggressive,Doctor,Home Purchase,35,High,Low,1.41,6,True,1,3,True,2
+CL0040,65,26978.25,79280.7,Conservative,Teacher,Home Purchase,0,High,Low,8.32,6,False,3,4,True,0
+CL0041,70,39172.87,52918.38,Conservative,Business Owner,Wealth Growth,0,High,Low,7.81,3,True,8,0,True,0
+CL0042,27,107974.31,176490.47,Aggressive,Consultant,Education Fund,38,Medium,Medium,8.89,1,True,7,3,True,0
+CL0043,62,133959.02,750723.04,Moderate,Lawyer,Estate Planning,3,Low,Medium,7.54,1,True,24,3,False,0
+CL0044,34,59435.14,423236.55,Moderate,Analyst,Wealth Growth,31,Low,Low,9.82,1,True,11,0,True,0
+CL0045,55,134040.38,61356.31,Conservative,Retired,Retirement,10,Medium,Medium,4.7,12,True,29,2,False,0
+CL0046,66,56754.19,46990.9,Conservative,Business Owner,Retirement,0,Low,Low,5.53,1,True,26,2,False,0
+CL0047,72,56604.06,124846.03,Aggressive,Retired,Education Fund,0,Medium,Low,2.66,6,True,22,2,False,0
+CL0048,50,79879.82,236451.92,Moderate,Lawyer,Retirement,15,Medium,Low,1.96,3,True,15,0,False,0
+CL0049,63,35219.98,74217.26,Conservative,Business Owner,Home Purchase,2,Low,Low,9.01,12,True,10,2,True,0
+CL0050,58,169776.58,863789.34,Moderate,Retired,Wealth Growth,7,Low,Medium,4.04,12,False,34,1,True,1
+CL0051,45,47617.0,76788.37,Conservative,Consultant,Education Fund,20,Low,Low,3.57,6,True,9,0,True,2
+CL0052,26,89209.44,193734.68,Conservative,Consultant,Wealth Growth,39,High,Medium,5.42,3,False,2,2,False,0
+CL0053,28,68863.3,6068.42,Moderate,Lawyer,Wealth Growth,37,Low,Low,6.5,12,True,8,3,True,1
+CL0054,26,99026.86,81448.79,Moderate,Business Owner,Estate Planning,39,Medium,Medium,7.84,6,True,6,2,False,1
+CL0055,35,62523.32,135021.23,Aggressive,Analyst,Home Purchase,30,High,Low,2.26,1,False,15,2,False,1
+CL0056,66,109164.04,99738.75,Conservative,Lawyer,Estate Planning,0,Low,Medium,5.16,3,True,15,2,True,0
+CL0057,64,67575.96,25936.99,Conservative,Manager,Education Fund,1,Low,Low,7.57,3,True,15,6,False,0
+CL0058,57,62055.42,91748.93,Aggressive,Manager,Education Fund,8,High,Low,4.08,3,True,36,3,True,1
+CL0059,51,119724.87,545972.31,Moderate,Retired,Wealth Growth,14,Low,Medium,4.11,6,False,31,1,True,2
+CL0060,42,54099.32,172180.48,Aggressive,Teacher,Home Purchase,23,High,Low,6.09,12,False,22,1,False,1
+CL0061,53,43751.91,89817.3,Conservative,Consultant,Retirement,12,High,Low,3.99,3,True,15,1,True,1
+CL0062,65,53905.71,52205.98,Aggressive,Engineer,Retirement,0,High,Low,5.19,6,False,17,1,False,0
+CL0063,48,32953.9,226980.16,Conservative,Teacher,Estate Planning,17,Low,Low,8.02,6,False,28,1,False,1
+CL0064,46,216789.02,174741.34,Conservative,Teacher,Estate Planning,19,Medium,High,2.89,6,True,26,1,True,1
+CL0065,38,67333.09,1442118.15,Aggressive,Executive,Home Purchase,27,Low,Low,5.47,6,True,1,1,False,0
+CL0066,43,34362.19,1332709.35,Conservative,Doctor,Education Fund,22,Low,Low,7.44,1,True,3,2,True,1
+CL0067,57,141255.97,276277.71,Aggressive,Executive,Home Purchase,8,High,Medium,6.43,3,False,4,1,True,0
+CL0068,42,70478.75,36267.01,Moderate,Consultant,Home Purchase,23,High,Low,8.36,12,True,2,1,False,0
+CL0069,54,96264.8,105536.8,Conservative,Lawyer,Home Purchase,11,High,Medium,8.02,1,False,23,2,True,1
+CL0070,63,81527.44,38553.26,Conservative,Engineer,Estate Planning,2,Low,Medium,9.11,3,True,11,4,True,0
+CL0071,62,47354.93,306301.41,Conservative,Doctor,Estate Planning,3,Low,Low,9.1,3,False,34,2,False,0
+CL0072,50,120806.91,89804.57,Moderate,Analyst,Income Generation,15,Low,Medium,9.63,1,True,30,1,False,2
+CL0073,64,37246.03,3831850.78,Moderate,Retired,Retirement,1,High,Low,7.59,1,True,20,2,False,0
+CL0074,67,106365.51,69995.64,Conservative,Lawyer,Education Fund,0,Low,Medium,7.55,1,False,25,3,True,0
+CL0075,58,51333.93,73815.34,Aggressive,Teacher,Education Fund,7,High,Low,8.11,1,True,12,5,False,0
+CL0076,49,117880.02,559260.78,Conservative,Engineer,Estate Planning,16,Medium,Medium,1.4,12,False,23,2,True,1
+CL0077,32,105296.42,147783.12,Very Aggressive,Lawyer,Home Purchase,33,Low,Medium,8.46,1,False,12,1,True,1
+CL0078,47,54533.16,96021.05,Moderate,Teacher,Home Purchase,18,Medium,Low,3.87,3,True,2,0,False,0
+CL0079,37,85536.61,172201.51,Aggressive,Doctor,Estate Planning,28,High,Medium,4.16,3,True,16,4,False,0
+CL0080,27,23607.64,113585.79,Very Aggressive,Lawyer,Estate Planning,38,Medium,Low,6.3,12,True,7,2,True,2
+CL0081,30,90741.62,208800.65,Very Aggressive,Analyst,Home Purchase,35,Medium,Medium,1.58,12,False,10,0,True,0
+CL0082,27,75680.95,299487.43,Aggressive,Business Owner,Wealth Growth,38,Low,Low,5.66,12,False,7,2,False,0
+CL0083,71,56020.39,628326.08,Conservative,Retired,Wealth Growth,0,Low,Low,5.29,6,False,12,0,True,0
+CL0084,49,39133.02,184551.23,Moderate,Analyst,Home Purchase,16,Low,Low,3.34,1,True,18,0,True,1
+CL0085,41,94253.89,169918.38,Moderate,Engineer,Home Purchase,24,Medium,Medium,5.89,1,True,6,2,True,0
+CL0086,37,76972.87,455401.68,Aggressive,Retired,Education Fund,28,Medium,Low,7.77,6,False,17,1,True,1
+CL0087,60,131091.91,245666.67,Moderate,Engineer,Retirement,5,Low,Medium,1.76,6,False,17,0,True,0
+CL0088,48,53605.2,204365.44,Moderate,Retired,Income Generation,17,Low,Low,4.89,3,True,15,1,False,1
+CL0089,51,76512.53,78862.71,Aggressive,Business Owner,Retirement,14,Low,Low,1.52,12,True,14,3,False,0
+CL0090,35,47830.47,629136.69,Very Aggressive,Business Owner,Home Purchase,30,Low,Low,1.01,3,True,15,1,False,2
+CL0091,56,67636.32,82710.81,Aggressive,Doctor,Retirement,9,Low,Low,9.56,12,True,29,3,True,2
+CL0092,39,40532.09,350889.9,Very Aggressive,Consultant,Retirement,26,Medium,Low,6.06,12,True,8,1,True,0
+CL0093,51,75354.92,337397.55,Moderate,Analyst,Wealth Growth,14,Low,Low,1.29,12,False,20,2,True,1
+CL0094,62,44938.73,93221.22,Moderate,Teacher,Estate Planning,3,Low,Low,6.31,12,True,13,1,False,0
+CL0095,42,206104.73,89765.91,Moderate,Consultant,Home Purchase,23,Medium,High,8.74,3,False,11,1,True,1
+CL0096,40,28673.99,146146.56,Moderate,Teacher,Income Generation,25,Medium,Low,9.47,1,True,20,1,False,0
+CL0097,63,66019.48,45471.48,Moderate,Analyst,Home Purchase,2,High,Low,2.8,6,False,11,0,False,0
+CL0098,33,148151.41,250073.68,Very Aggressive,Executive,Wealth Growth,32,Medium,Medium,8.22,3,False,7,4,True,0
+CL0099,38,43230.04,91065.75,Very Aggressive,Analyst,Estate Planning,27,Low,Low,9.78,12,False,18,4,True,3
+CL0100,59,48719.93,29900.99,Conservative,Business Owner,Estate Planning,6,High,Low,2.57,1,False,24,2,False,0
+CL0101,73,218990.96,266908.74,Conservative,Lawyer,Education Fund,0,Low,High,6.46,6,False,6,3,True,0
+CL0102,42,119181.37,413502.7,Conservative,Retired,Education Fund,23,Medium,Medium,9.18,6,False,14,3,True,2
+CL0103,49,42494.55,226529.36,Aggressive,Analyst,Education Fund,16,Low,Low,4.59,6,False,1,1,False,1
+CL0104,27,22940.58,73915.12,Aggressive,Doctor,Wealth Growth,38,Medium,Low,2.31,1,True,7,1,True,0
+CL0105,61,77026.73,12275.31,Moderate,Business Owner,Retirement,4,Medium,Low,5.02,6,False,20,1,True,0
+CL0106,44,64510.85,91746.43,Conservative,Retired,Retirement,21,Low,Low,1.8,1,True,14,2,False,0
+CL0107,49,94671.08,246664.94,Moderate,Manager,Home Purchase,16,Medium,Medium,5.4,12,True,23,0,True,1
+CL0108,32,43831.83,1618220.46,Very Aggressive,Business Owner,Home Purchase,33,Low,Low,7.23,6,False,10,0,True,3
+CL0109,49,104064.17,676329.98,Conservative,Business Owner,Retirement,16,Medium,Medium,4.54,1,True,28,1,True,3
+CL0110,55,79395.86,249361.96,Moderate,Doctor,Estate Planning,10,Low,Low,7.01,3,False,13,3,True,0
+CL0111,39,116898.07,1092138.93,Aggressive,Engineer,Wealth Growth,26,Low,Medium,5.94,1,True,19,1,False,2
+CL0112,27,81731.8,174570.12,Very Aggressive,Doctor,Retirement,38,High,Medium,8.32,1,True,7,1,True,1
+CL0113,70,52767.84,260537.33,Aggressive,Retired,Retirement,0,Low,Low,9.41,3,True,14,1,True,0
+CL0114,51,61629.61,409867.54,Moderate,Analyst,Wealth Growth,14,Low,Low,7.46,3,True,4,2,False,1
+CL0115,73,26997.6,276114.16,Very Aggressive,Lawyer,Estate Planning,0,Low,Low,8.25,1,True,13,3,True,0
+CL0116,34,47501.92,44457.83,Very Aggressive,Consultant,Wealth Growth,31,Medium,Low,6.01,6,False,14,3,False,1
+CL0117,71,76987.6,105596.76,Conservative,Analyst,Wealth Growth,0,Medium,Low,2.61,1,False,28,1,True,0
+CL0118,37,57288.72,3597145.62,Very Aggressive,Manager,Home Purchase,28,Low,Low,7.26,6,True,17,1,True,2
+CL0119,56,49535.07,127478.57,Conservative,Consultant,Wealth Growth,9,High,Low,2.73,12,True,6,1,True,0
+CL0120,29,66044.48,79042.06,Moderate,Consultant,Education Fund,36,Medium,Low,7.12,12,True,3,1,True,0
+CL0121,59,52562.11,1292644.41,Conservative,Business Owner,Retirement,6,Medium,Low,9.62,1,False,16,3,True,2
+CL0122,47,34677.41,111336.21,Very Aggressive,Doctor,Estate Planning,18,High,Low,5.86,1,False,20,1,False,0
+CL0123,40,32238.56,167681.7,Conservative,Executive,Income Generation,25,Low,Low,3.05,1,True,20,1,True,1
+CL0124,50,72714.01,3241670.76,Very Aggressive,Executive,Education Fund,15,Low,Low,9.93,1,True,12,1,False,1
+CL0125,54,42128.03,273966.44,Conservative,Consultant,Estate Planning,11,High,Low,3.9,6,True,2,2,False,1
+CL0126,57,59129.58,434225.63,Moderate,Engineer,Estate Planning,8,Medium,Low,2.57,6,False,6,1,True,0
+CL0127,49,56725.61,149859.13,Aggressive,Doctor,Retirement,16,Low,Low,6.35,6,True,18,2,True,1
+CL0128,55,42432.36,150966.26,Very Aggressive,Executive,Estate Planning,10,Low,Low,7.26,1,True,9,1,True,0
+CL0129,40,95667.03,1010136.67,Aggressive,Retired,Retirement,25,Low,Medium,3.09,12,True,20,2,False,1
+CL0130,31,22652.06,4154310.25,Moderate,Business Owner,Wealth Growth,34,Low,Low,9.67,6,True,11,3,True,1
+CL0131,50,36422.68,156823.02,Moderate,Business Owner,Home Purchase,15,Low,Low,8.6,6,True,4,3,False,1
+CL0132,66,42850.12,566870.2,Moderate,Consultant,Wealth Growth,0,Low,Low,3.29,3,False,21,3,True,0
+CL0133,41,60839.96,65900.32,Conservative,Executive,Wealth Growth,24,Medium,Low,5.61,1,True,8,0,False,0
+CL0134,48,17730.63,203398.22,Moderate,Lawyer,Education Fund,17,High,Low,9.74,6,False,28,2,False,0
+CL0135,34,81110.33,784962.06,Moderate,Business Owner,Retirement,31,Low,Medium,2.09,3,True,14,1,False,1
+CL0136,64,58783.23,48133.99,Aggressive,Consultant,Home Purchase,1,Medium,Low,6.55,3,True,15,0,False,0
+CL0137,33,35510.92,15373.06,Aggressive,Doctor,Retirement,32,Medium,Low,9.49,3,False,13,1,False,1
+CL0138,63,91015.16,61305.54,Conservative,Analyst,Retirement,2,High,Medium,7.56,6,True,32,1,False,0
+CL0139,46,142193.71,233335.03,Conservative,Doctor,Wealth Growth,19,Medium,Medium,1.83,3,True,23,4,True,2
+CL0140,71,54758.89,551859.69,Conservative,Teacher,Education Fund,0,Medium,Low,8.31,12,False,1,1,False,0
+CL0141,58,68208.97,30314.77,Aggressive,Consultant,Education Fund,7,Medium,Low,2.69,1,True,9,1,False,0
+CL0142,41,88160.68,625689.82,Aggressive,Business Owner,Education Fund,24,High,Medium,5.23,6,False,4,3,True,1
+CL0143,63,107288.24,81830.28,Conservative,Engineer,Wealth Growth,2,Medium,Medium,5.33,3,False,37,3,False,0
+CL0144,42,51370.7,176083.33,Moderate,Executive,Retirement,23,Medium,Low,2.34,12,True,22,3,True,0
+CL0145,73,39276.03,138373.04,Conservative,Executive,Income Generation,0,Medium,Low,7.62,6,False,33,3,True,0
+CL0146,38,91587.22,465496.12,Very Aggressive,Consultant,Income Generation,27,Low,Medium,6.09,3,True,13,5,True,1
+CL0147,29,49790.77,263583.51,Very Aggressive,Executive,Estate Planning,36,Low,Low,5.35,3,False,9,3,True,0
+CL0148,68,72959.13,81787.08,Moderate,Analyst,Estate Planning,0,High,Low,1.62,12,True,22,1,False,0
+CL0149,34,94541.32,62080.38,Aggressive,Consultant,Wealth Growth,31,Medium,Medium,1.59,1,False,14,2,True,1
+CL0150,39,61913.61,302285.45,Very Aggressive,Business Owner,Income Generation,26,Low,Low,4.77,12,False,19,3,False,2
+CL0151,65,39673.59,133650.67,Moderate,Business Owner,Retirement,0,Medium,Low,9.82,1,False,39,2,True,0
+CL0152,25,34624.86,125332.17,Aggressive,Manager,Estate Planning,40,Low,Low,1.88,12,True,5,1,True,2
+CL0153,73,43348.09,62378.1,Conservative,Analyst,Retirement,0,Low,Low,7.81,3,True,21,1,True,0
+CL0154,65,132097.69,256745.71,Moderate,Retired,Retirement,0,Medium,Medium,1.85,6,False,33,2,True,0
+CL0155,74,56186.64,56804.89,Conservative,Engineer,Home Purchase,0,Low,Low,1.85,12,False,36,1,False,0
+CL0156,39,61940.39,452855.52,Moderate,Consultant,Home Purchase,26,Medium,Low,8.14,6,False,3,2,False,0
+CL0157,32,69493.68,405584.98,Moderate,Analyst,Wealth Growth,33,Low,Low,6.54,3,False,9,5,False,0
+CL0158,62,72761.58,64418.51,Conservative,Engineer,Home Purchase,3,Low,Low,8.41,3,True,5,2,False,0
+CL0159,30,36196.9,639124.32,Aggressive,Doctor,Wealth Growth,35,High,Low,5.13,1,True,10,2,False,1
+CL0160,45,91908.24,132895.59,Aggressive,Doctor,Home Purchase,20,Low,Medium,6.52,6,False,22,3,True,1
+CL0161,59,47462.32,207190.01,Conservative,Doctor,Estate Planning,6,High,Low,3.04,12,True,3,2,True,0
+CL0162,70,71061.87,211945.31,Conservative,Business Owner,Education Fund,0,High,Low,1.53,6,True,33,1,True,0
+CL0163,58,25528.75,10589.42,Aggressive,Doctor,Home Purchase,7,Medium,Low,4.42,3,False,20,0,True,0
+CL0164,62,85367.94,96511.39,Conservative,Business Owner,Home Purchase,3,High,Medium,7.79,1,False,7,3,False,0
+CL0165,38,49504.16,116026.89,Conservative,Manager,Retirement,27,Low,Low,1.42,1,True,18,1,True,2
+CL0166,52,74173.07,478763.9,Moderate,Manager,Retirement,13,High,Low,2.67,6,True,30,1,False,2
+CL0167,61,37658.86,216650.94,Conservative,Executive,Estate Planning,4,High,Low,7.02,1,True,32,2,True,0
+CL0168,36,34193.43,142639.36,Moderate,Manager,Home Purchase,29,Low,Low,2.54,1,False,16,3,True,2
+CL0169,48,125434.56,338870.19,Moderate,Analyst,Income Generation,17,Medium,Medium,1.64,1,True,12,2,True,1
+CL0170,59,75058.02,36751.25,Moderate,Lawyer,Wealth Growth,6,Low,Low,5.65,3,False,8,0,True,0
+CL0171,45,28988.2,111290.15,Moderate,Retired,Wealth Growth,20,Low,Low,3.5,12,True,17,0,True,2
+CL0172,35,57986.46,80151.14,Very Aggressive,Lawyer,Education Fund,30,Low,Low,4.51,6,True,8,2,True,4
+CL0173,54,134069.06,477446.4,Conservative,Teacher,Estate Planning,11,Low,Medium,5.11,3,True,28,3,False,1
+CL0174,34,107805.89,20317.13,Conservative,Lawyer,Education Fund,31,Medium,Medium,9.22,1,True,3,1,False,0
+CL0175,40,70155.63,1592989.08,Aggressive,Retired,Retirement,25,Low,Low,4.59,1,True,20,2,True,1
+CL0176,69,37349.49,43760.91,Moderate,Engineer,Education Fund,0,Low,Low,8.19,6,True,15,1,False,0
+CL0177,56,114940.53,22137.09,Aggressive,Manager,Home Purchase,9,Medium,Medium,4.37,12,True,7,1,True,0
+CL0178,53,18494.63,243141.54,Conservative,Doctor,Retirement,12,Low,Low,8.13,6,True,33,4,True,0
+CL0179,74,47243.97,159956.51,Moderate,Analyst,Wealth Growth,0,High,Low,4.46,6,True,27,1,False,0
+CL0180,39,34611.4,155874.35,Very Aggressive,Analyst,Income Generation,26,Low,Low,4.37,6,False,4,2,False,0
+CL0181,41,27297.81,42103.2,Moderate,Teacher,Income Generation,24,Low,Low,5.98,3,True,21,1,True,0
+CL0182,73,165486.83,180308.46,Conservative,Doctor,Wealth Growth,0,High,Medium,5.9,1,True,24,2,True,0
+CL0183,41,38137.63,581154.26,Moderate,Retired,Income Generation,24,Medium,Low,5.15,6,True,21,3,False,1
+CL0184,71,49967.02,227782.31,Moderate,Teacher,Education Fund,0,Low,Low,8.89,12,False,19,1,False,0
+CL0185,30,24673.47,739926.25,Moderate,Analyst,Estate Planning,35,Low,Low,7.86,6,False,10,5,False,0
+CL0186,33,29961.75,516952.77,Moderate,Lawyer,Home Purchase,32,Low,Low,3.3,1,True,13,3,False,1
+CL0187,45,106159.14,86002.5,Moderate,Analyst,Retirement,20,Low,Medium,9.62,6,False,8,1,True,0
+CL0188,60,77460.34,384150.58,Conservative,Analyst,Income Generation,5,Medium,Low,7.92,12,False,1,2,True,0
+CL0189,70,96850.82,42070.09,Conservative,Doctor,Wealth Growth,0,Low,Medium,5.94,3,False,32,0,False,0
+CL0190,62,47494.33,125074.82,Moderate,Lawyer,Retirement,3,Medium,Low,7.36,12,True,26,1,True,0
+CL0191,63,27002.9,65574.38,Conservative,Doctor,Estate Planning,2,Low,Low,1.2,6,True,1,1,True,0
+CL0192,43,118223.16,33840.57,Conservative,Analyst,Wealth Growth,22,High,Medium,5.53,3,True,23,1,False,0
+CL0193,52,40802.83,47055.29,Moderate,Lawyer,Income Generation,13,Medium,Low,2.08,6,False,18,1,False,2
+CL0194,73,43778.8,165786.28,Conservative,Manager,Wealth Growth,0,Medium,Low,1.56,3,True,6,2,True,0
+CL0195,25,65673.48,46002.08,Very Aggressive,Retired,Wealth Growth,40,Medium,Low,9.16,6,True,5,2,False,1
+CL0196,51,75414.6,481266.69,Conservative,Lawyer,Home Purchase,14,Low,Low,8.88,1,False,11,3,False,1
+CL0197,61,17807.82,156967.49,Aggressive,Consultant,Income Generation,4,Low,Low,2.0,12,True,7,4,False,0
+CL0198,35,91012.66,780936.34,Aggressive,Engineer,Retirement,30,Medium,Medium,1.32,1,True,7,0,False,1
+CL0199,52,38165.59,350133.68,Aggressive,Executive,Income Generation,13,Low,Low,4.31,1,False,10,1,False,0
+CL0200,62,53407.16,49354.33,Conservative,Engineer,Retirement,3,Low,Low,5.78,3,True,29,4,False,0
+CL0201,71,48002.86,108739.59,Aggressive,Retired,Wealth Growth,0,Medium,Low,1.69,6,False,34,1,True,0
+CL0202,49,63002.4,1044265.35,Moderate,Lawyer,Wealth Growth,16,Low,Low,1.01,6,False,13,2,False,2
+CL0203,46,69984.9,194836.89,Moderate,Consultant,Home Purchase,19,Low,Low,1.54,12,True,26,2,False,1
+CL0204,46,31885.85,77681.03,Conservative,Executive,Home Purchase,19,Low,Low,6.6,3,True,19,1,False,1
+CL0205,67,111479.02,55349.57,Moderate,Engineer,Retirement,0,Low,Medium,7.21,3,True,5,1,True,0
+CL0206,57,61018.41,328235.68,Conservative,Doctor,Estate Planning,8,Medium,Low,7.12,1,False,22,2,True,2
+CL0207,69,48309.22,329807.33,Very Aggressive,Teacher,Home Purchase,0,Low,Low,9.56,12,True,26,1,True,0
+CL0208,42,41843.01,196509.39,Moderate,Engineer,Income Generation,23,High,Low,2.71,6,False,22,4,False,1
+CL0209,54,120118.75,666862.88,Conservative,Manager,Home Purchase,11,Medium,Medium,7.94,3,False,34,0,True,1
+CL0210,67,61707.51,33258.8,Aggressive,Teacher,Education Fund,0,Low,Low,3.21,1,True,13,0,False,0
+CL0211,51,59658.98,340454.32,Moderate,Teacher,Retirement,14,Low,Low,6.72,12,False,31,0,True,0
+CL0212,41,42518.1,420311.22,Moderate,Lawyer,Income Generation,24,Low,Low,6.91,3,False,21,1,True,0
+CL0213,65,74660.82,57645.02,Conservative,Engineer,Income Generation,0,Low,Low,7.47,12,True,35,2,True,0
+CL0214,31,51124.58,611552.97,Aggressive,Business Owner,Estate Planning,34,High,Low,9.0,3,True,11,1,False,0
+CL0215,70,60208.62,381386.87,Conservative,Business Owner,Estate Planning,0,High,Low,8.52,1,False,29,2,False,0
+CL0216,47,55072.29,361999.92,Moderate,Doctor,Income Generation,18,Medium,Low,6.31,12,True,27,2,True,2
+CL0217,28,110049.64,435681.39,Very Aggressive,Analyst,Education Fund,37,Low,Medium,3.73,3,False,8,1,True,2
+CL0218,46,124227.02,20658.39,Aggressive,Manager,Estate Planning,19,Low,Medium,5.9,3,True,26,3,True,1
+CL0219,49,65251.73,45653.01,Aggressive,Teacher,Wealth Growth,16,Medium,Low,2.55,1,False,24,1,True,1
+CL0220,63,48586.94,504178.57,Conservative,Teacher,Wealth Growth,2,Low,Low,2.28,3,True,3,0,False,0
+CL0221,72,82191.39,180875.2,Conservative,Executive,Retirement,0,Low,Medium,2.47,12,True,4,1,False,0
+CL0222,64,76348.51,727577.03,Aggressive,Teacher,Estate Planning,1,Low,Low,6.03,1,False,33,1,True,0
+CL0223,51,35650.72,153607.0,Very Aggressive,Retired,Education Fund,14,Medium,Low,9.57,12,True,10,3,False,1
+CL0224,38,104379.58,1658869.99,Very Aggressive,Business Owner,Income Generation,27,High,Medium,1.11,12,True,18,2,True,1
+CL0225,52,42505.85,135690.72,Aggressive,Teacher,Estate Planning,13,Low,Low,4.89,6,False,2,1,False,2
+CL0226,47,128049.17,89882.89,Conservative,Doctor,Education Fund,18,Low,Medium,3.49,3,False,8,0,True,0
+CL0227,30,72699.16,170496.91,Aggressive,Engineer,Education Fund,35,Low,Low,6.24,1,True,10,0,False,2
+CL0228,48,66412.04,176877.59,Moderate,Business Owner,Wealth Growth,17,Low,Low,1.68,3,True,20,3,True,1
+CL0229,34,158630.91,83264.89,Aggressive,Consultant,Income Generation,31,Medium,Medium,3.25,3,False,1,0,True,1
+CL0230,72,29078.12,905656.99,Conservative,Lawyer,Wealth Growth,0,Medium,Low,4.47,6,True,36,3,False,0
+CL0231,30,59173.19,132028.74,Conservative,Business Owner,Retirement,35,Medium,Low,9.23,12,False,4,2,False,2
+CL0232,44,80303.53,42017.09,Aggressive,Business Owner,Education Fund,21,Low,Medium,9.2,12,True,5,0,False,0
+CL0233,74,84206.39,969654.78,Moderate,Retired,Income Generation,0,Low,Medium,9.56,3,False,19,2,True,0
+CL0234,62,92464.31,472006.96,Moderate,Doctor,Income Generation,3,Low,Medium,4.34,1,True,25,4,False,0
+CL0235,26,30659.48,373809.78,Aggressive,Retired,Estate Planning,39,Low,Low,4.98,12,True,6,0,False,0
+CL0236,35,31389.99,271717.11,Aggressive,Analyst,Education Fund,30,Low,Low,5.23,12,False,15,2,True,1
+CL0237,53,88892.76,244766.89,Aggressive,Analyst,Income Generation,12,Medium,Medium,1.99,1,True,12,1,True,0
+CL0238,48,42871.59,543966.13,Very Aggressive,Engineer,Retirement,17,High,Low,3.94,3,True,28,1,False,0
+CL0239,69,29722.6,165578.13,Aggressive,Lawyer,Wealth Growth,0,Medium,Low,8.54,6,True,30,2,False,0
+CL0240,37,40802.2,958589.54,Aggressive,Manager,Income Generation,28,Low,Low,7.67,1,False,6,2,True,1
+CL0241,38,70036.3,56516.03,Aggressive,Engineer,Retirement,27,Low,Low,2.91,6,True,18,4,False,2
+CL0242,66,59887.48,34317.05,Conservative,Manager,Education Fund,0,High,Low,6.68,12,False,29,3,False,0
+CL0243,27,61029.89,28615.11,Aggressive,Retired,Estate Planning,38,Low,Low,8.13,1,False,3,3,True,2
+CL0244,46,58304.8,706644.27,Moderate,Retired,Education Fund,19,Medium,Low,5.06,6,False,15,1,True,2
+CL0245,56,59082.01,80347.5,Conservative,Manager,Home Purchase,9,Medium,Low,8.63,12,False,18,2,False,1
+CL0246,43,64570.06,115853.18,Moderate,Doctor,Education Fund,22,Medium,Low,4.37,12,False,23,1,True,1
+CL0247,52,40881.7,219413.84,Conservative,Manager,Wealth Growth,13,Low,Low,6.23,1,True,32,2,False,0
+CL0248,43,120775.05,376052.46,Conservative,Lawyer,Retirement,22,Low,Medium,9.01,1,True,16,5,True,1
+CL0249,40,43688.66,48549.22,Moderate,Executive,Retirement,25,Low,Low,4.82,12,False,11,1,False,1
+CL0250,42,57478.4,312404.93,Moderate,Analyst,Home Purchase,23,Medium,Low,6.73,6,False,1,3,False,1
+CL0251,39,55367.41,782288.59,Very Aggressive,Business Owner,Income Generation,26,Medium,Low,7.96,12,True,19,1,True,2
+CL0252,70,32284.03,658419.96,Aggressive,Executive,Retirement,0,High,Low,3.93,1,True,13,3,True,0
+CL0253,72,203766.48,39673.4,Conservative,Retired,Home Purchase,0,Low,High,9.65,6,True,11,0,True,0
+CL0254,59,67494.03,290974.51,Moderate,Retired,Estate Planning,6,Low,Low,5.6,3,True,16,2,True,2
+CL0255,67,136731.32,1542169.74,Aggressive,Doctor,Estate Planning,0,Low,Medium,4.34,12,True,5,6,True,0
+CL0256,42,95713.15,106305.79,Conservative,Lawyer,Home Purchase,23,High,Medium,6.68,6,False,22,2,False,1
+CL0257,36,62726.54,85718.54,Aggressive,Lawyer,Estate Planning,29,High,Low,1.55,3,False,15,5,True,1
+CL0258,60,65233.66,113498.16,Conservative,Executive,Income Generation,5,Medium,Low,7.32,1,True,30,3,False,0
+CL0259,40,82023.81,61995.75,Moderate,Executive,Estate Planning,25,High,Medium,9.98,12,True,17,4,True,0
+CL0260,36,71078.03,235658.77,Very Aggressive,Lawyer,Home Purchase,29,Low,Low,4.47,3,True,16,1,False,0
+CL0261,39,25562.8,93397.62,Aggressive,Teacher,Wealth Growth,26,Low,Low,3.69,3,True,10,1,False,0
+CL0262,61,91631.89,985284.43,Conservative,Executive,Estate Planning,4,Low,Medium,8.03,12,True,35,0,True,0
+CL0263,47,57509.19,59894.07,Moderate,Executive,Estate Planning,18,High,Low,1.51,12,True,22,5,True,3
+CL0264,51,16785.17,1766582.0,Aggressive,Teacher,Home Purchase,14,Medium,Low,7.18,12,True,31,1,False,1
+CL0265,64,68252.9,36093.59,Moderate,Manager,Income Generation,1,Low,Low,6.8,12,False,8,2,False,0
+CL0266,52,67258.42,125028.8,Moderate,Executive,Home Purchase,13,Low,Low,9.13,12,False,8,3,False,1
+CL0267,55,23714.37,443530.08,Very Aggressive,Engineer,Income Generation,10,Low,Low,3.27,1,False,35,4,True,0
+CL0268,60,21088.57,80697.16,Conservative,Lawyer,Wealth Growth,5,Low,Low,9.29,1,False,8,1,False,0
+CL0269,63,92250.68,1007178.99,Moderate,Executive,Home Purchase,2,Medium,Medium,7.34,1,False,29,4,False,0
+CL0270,43,87913.06,210760.1,Moderate,Manager,Estate Planning,22,Medium,Medium,1.45,12,True,9,1,True,1
+CL0271,39,128791.48,129216.06,Very Aggressive,Retired,Education Fund,26,Low,Medium,9.3,12,True,11,2,False,3
+CL0272,62,128917.44,192031.25,Conservative,Consultant,Education Fund,3,Low,Medium,1.27,6,True,19,3,True,0
+CL0273,62,38383.37,512143.77,Conservative,Business Owner,Home Purchase,3,High,Low,1.09,12,True,36,3,True,0
+CL0274,52,39731.98,36255.49,Aggressive,Consultant,Estate Planning,13,High,Low,2.67,12,True,32,0,True,0
+CL0275,36,38556.88,35868.79,Aggressive,Teacher,Estate Planning,29,High,Low,2.7,12,True,9,6,True,0
+CL0276,68,25496.79,25227.75,Aggressive,Doctor,Income Generation,0,High,Low,9.18,6,True,1,5,True,0
+CL0277,57,71263.86,67578.01,Very Aggressive,Analyst,Estate Planning,8,Low,Low,7.6,1,True,5,1,True,0
+CL0278,51,155547.95,430140.5,Aggressive,Manager,Income Generation,14,Low,Medium,3.94,1,True,11,1,False,1
+CL0279,69,29369.39,276880.87,Aggressive,Doctor,Wealth Growth,0,Medium,Low,7.3,6,False,28,3,False,0
+CL0280,52,57931.28,279508.13,Moderate,Lawyer,Wealth Growth,13,Low,Low,1.47,12,True,22,2,False,0
+CL0281,45,52750.83,194069.1,Aggressive,Business Owner,Wealth Growth,20,Medium,Low,2.42,1,True,25,1,True,2
+CL0282,32,76284.37,283225.75,Moderate,Engineer,Retirement,33,Low,Low,3.73,6,True,5,3,True,1
+CL0283,74,61666.25,278242.13,Moderate,Business Owner,Education Fund,0,Low,Low,4.76,6,True,35,0,True,0
+CL0284,60,73476.82,199272.71,Conservative,Manager,Retirement,5,Low,Low,4.94,6,True,1,3,True,0
+CL0285,39,32824.33,101233.31,Moderate,Consultant,Education Fund,26,High,Low,1.38,1,True,19,2,True,2
+CL0286,32,58387.58,75587.92,Moderate,Manager,Wealth Growth,33,Low,Low,3.57,3,False,12,0,False,1
+CL0287,69,67990.9,104140.28,Moderate,Executive,Education Fund,0,Low,Low,3.25,3,True,37,3,False,0
+CL0288,67,127238.27,70927.77,Conservative,Executive,Wealth Growth,0,Medium,Medium,8.25,3,True,22,3,False,0
+CL0289,47,18603.83,31568.72,Moderate,Teacher,Estate Planning,18,Low,Low,1.59,1,True,23,1,True,1
+CL0290,38,95934.71,616873.2,Moderate,Engineer,Retirement,27,High,Medium,1.47,6,False,18,0,True,2
+CL0291,41,76542.68,105912.1,Very Aggressive,Executive,Wealth Growth,24,Low,Low,1.46,6,True,18,5,False,0
+CL0292,28,61124.18,276952.85,Moderate,Teacher,Estate Planning,37,Medium,Low,3.44,6,True,8,1,True,0
+CL0293,60,56651.14,55493.95,Moderate,Analyst,Education Fund,5,High,Low,1.75,12,True,7,0,True,0
+CL0294,61,56351.39,1357825.21,Moderate,Engineer,Home Purchase,4,Medium,Low,2.95,1,False,27,3,True,0
+CL0295,56,49268.4,196745.09,Conservative,Business Owner,Retirement,9,Low,Low,7.27,1,True,29,1,True,0
+CL0296,43,92154.03,244901.09,Aggressive,Consultant,Wealth Growth,22,Low,Medium,5.91,3,True,20,2,True,1
+CL0297,33,93571.11,1462333.85,Very Aggressive,Consultant,Estate Planning,32,Low,Medium,5.21,3,True,10,2,False,0
+CL0298,55,95227.36,312198.36,Moderate,Analyst,Home Purchase,10,Medium,Medium,1.15,3,True,17,3,False,0
+CL0299,48,41767.99,166527.15,Moderate,Manager,Income Generation,17,Low,Low,9.67,6,True,27,4,True,1
+CL0300,66,81578.01,33539.39,Moderate,Consultant,Home Purchase,0,Low,Medium,1.54,12,True,20,1,False,0
+CL0301,56,88404.18,155309.72,Moderate,Analyst,Education Fund,9,Low,Medium,1.12,12,False,20,4,False,1
+CL0302,39,65667.23,501570.09,Aggressive,Analyst,Education Fund,26,Medium,Low,1.62,3,False,19,2,True,1
+CL0303,38,27009.08,464637.26,Very Aggressive,Teacher,Estate Planning,27,Medium,Low,6.23,6,True,16,2,False,0
+CL0304,30,82143.36,230485.43,Very Aggressive,Consultant,Education Fund,35,Low,Medium,2.14,6,True,10,3,True,1
+CL0305,59,31295.99,65550.27,Conservative,Lawyer,Wealth Growth,6,Medium,Low,8.66,6,False,5,1,True,1
+CL0306,51,50763.86,126247.51,Moderate,Lawyer,Home Purchase,14,Low,Low,2.59,6,False,11,5,True,1
+CL0307,30,137187.47,418131.43,Moderate,Consultant,Estate Planning,35,Medium,Medium,7.0,12,False,10,5,True,0
+CL0308,71,100974.72,247638.04,Conservative,Business Owner,Income Generation,0,Low,Medium,9.67,12,True,23,2,True,0
+CL0309,63,59160.62,276378.3,Conservative,Consultant,Retirement,2,Low,Low,3.66,6,True,19,2,False,0
+CL0310,25,61040.69,266577.05,Moderate,Lawyer,Wealth Growth,40,High,Low,1.67,6,True,5,4,False,3
+CL0311,28,122142.95,81238.58,Aggressive,Lawyer,Income Generation,37,Low,Medium,9.41,6,False,8,3,True,0
+CL0312,59,21322.57,71453.51,Moderate,Retired,Home Purchase,6,Low,Low,8.95,6,True,38,3,True,0
+CL0313,31,36373.34,175907.17,Very Aggressive,Doctor,Wealth Growth,34,Low,Low,2.46,12,True,11,2,True,0
+CL0314,59,50781.15,87817.58,Moderate,Teacher,Wealth Growth,6,Medium,Low,7.11,12,False,18,2,False,1
+CL0315,63,109233.04,238131.04,Conservative,Executive,Estate Planning,2,Low,Medium,6.67,3,True,26,2,False,0
+CL0316,47,36623.26,23328.56,Moderate,Teacher,Estate Planning,18,High,Low,5.23,3,True,27,0,False,0
+CL0317,36,44580.21,448265.01,Moderate,Business Owner,Retirement,29,Low,Low,6.8,1,True,16,3,True,0
+CL0318,35,70468.45,693854.37,Moderate,Executive,Education Fund,30,Medium,Low,5.99,12,False,15,1,True,1
+CL0319,56,79767.56,35187.1,Moderate,Retired,Home Purchase,9,Low,Low,1.54,6,False,32,3,True,0
+CL0320,34,47154.15,36092.4,Conservative,Consultant,Education Fund,31,Low,Low,5.61,6,False,8,1,True,0
+CL0321,69,101495.76,4416542.18,Very Aggressive,Engineer,Wealth Growth,0,Low,Medium,3.32,1,True,15,5,False,0
+CL0322,32,47701.88,125193.53,Moderate,Executive,Education Fund,33,Low,Low,2.11,12,False,12,4,True,1
+CL0323,52,34311.66,1361640.99,Moderate,Manager,Estate Planning,13,Low,Low,1.22,1,True,32,0,False,2
+CL0324,69,50842.68,125976.65,Conservative,Engineer,Home Purchase,0,Medium,Low,7.1,6,True,12,0,True,0
+CL0325,35,47518.36,483662.16,Aggressive,Executive,Education Fund,30,High,Low,7.57,12,True,15,2,False,1
+CL0326,43,40941.92,170451.89,Conservative,Engineer,Income Generation,22,High,Low,9.01,6,True,16,3,False,2
+CL0327,46,118663.76,40035.06,Moderate,Lawyer,Education Fund,19,Low,Medium,4.22,6,True,15,1,False,1
+CL0328,71,58424.19,134264.62,Moderate,Executive,Home Purchase,0,Medium,Low,3.35,1,False,31,1,True,0
+CL0329,73,49066.36,78095.95,Conservative,Analyst,Home Purchase,0,Medium,Low,5.62,1,True,6,2,True,0
+CL0330,26,38345.43,151114.32,Aggressive,Business Owner,Education Fund,39,Medium,Low,4.67,1,True,1,1,False,2
+CL0331,43,74685.37,704580.09,Moderate,Business Owner,Income Generation,22,Low,Low,3.95,1,True,18,2,True,1
+CL0332,63,94654.88,400007.72,Moderate,Executive,Education Fund,2,Medium,Medium,1.13,1,False,15,2,True,0
+CL0333,41,56744.99,539988.35,Moderate,Engineer,Education Fund,24,Medium,Low,7.11,1,True,10,1,False,0
+CL0334,33,49197.54,31713.77,Moderate,Retired,Estate Planning,32,High,Low,1.36,6,True,13,2,True,1
+CL0335,55,36574.19,115729.85,Aggressive,Executive,Estate Planning,10,Medium,Low,6.18,3,False,3,1,False,1
+CL0336,43,90285.05,171912.3,Aggressive,Teacher,Education Fund,22,High,Medium,8.16,12,False,14,2,True,0
+CL0337,71,89403.53,79508.08,Conservative,Teacher,Home Purchase,0,Medium,Medium,5.37,1,True,13,4,False,0
+CL0338,49,64635.0,100325.27,Conservative,Analyst,Retirement,16,Low,Low,3.75,12,False,29,0,True,0
+CL0339,63,86309.08,330547.77,Aggressive,Executive,Home Purchase,2,Low,Medium,8.73,1,False,29,2,False,0
+CL0340,69,62106.04,135904.6,Conservative,Manager,Estate Planning,0,High,Low,4.45,1,False,33,2,False,0
+CL0341,59,40837.66,9163.66,Aggressive,Engineer,Retirement,6,High,Low,2.28,12,False,23,2,True,0
+CL0342,74,29950.04,421654.9,Conservative,Executive,Wealth Growth,0,High,Low,3.68,12,False,32,3,True,0
+CL0343,38,68906.42,12592.86,Aggressive,Consultant,Wealth Growth,27,High,Low,5.55,1,True,14,2,False,1
+CL0344,45,111379.23,107068.23,Aggressive,Engineer,Income Generation,20,High,Medium,7.06,6,True,2,4,True,0
+CL0345,65,40196.31,3905017.34,Aggressive,Executive,Income Generation,0,Low,Low,5.98,3,False,22,5,False,0
+CL0346,28,20160.24,201626.45,Moderate,Business Owner,Education Fund,37,Medium,Low,7.47,1,False,6,0,True,1
+CL0347,73,112018.72,95047.35,Conservative,Retired,Income Generation,0,Low,Medium,7.08,3,False,18,1,False,0
+CL0348,28,59570.58,232265.72,Very Aggressive,Executive,Income Generation,37,Medium,Low,3.24,1,False,8,2,True,0
+CL0349,30,98805.88,89582.48,Conservative,Executive,Income Generation,35,Low,Medium,3.17,12,True,7,1,True,1
+CL0350,46,68320.43,1239133.12,Aggressive,Doctor,Education Fund,19,Low,Low,7.38,3,True,14,4,True,0
+CL0351,74,76305.53,92838.19,Moderate,Engineer,Estate Planning,0,Low,Low,9.6,6,False,16,2,True,0
+CL0352,25,60150.99,737233.58,Conservative,Analyst,Retirement,40,High,Low,9.83,1,True,5,5,True,2
+CL0353,65,36427.11,269474.72,Moderate,Retired,Wealth Growth,0,Low,Low,4.4,1,True,23,3,True,0
+CL0354,69,60892.34,1559223.82,Aggressive,Doctor,Estate Planning,0,Medium,Low,6.58,12,False,26,4,False,0
+CL0355,56,75775.98,211507.5,Aggressive,Engineer,Retirement,9,Medium,Low,7.04,3,True,7,3,True,2
+CL0356,36,133838.67,439712.17,Moderate,Business Owner,Wealth Growth,29,High,Medium,2.84,3,True,2,2,True,1
+CL0357,50,49873.6,135732.45,Moderate,Engineer,Home Purchase,15,Low,Low,4.48,1,True,30,0,False,0
+CL0358,48,75845.87,125974.33,Conservative,Teacher,Wealth Growth,17,High,Low,2.85,6,True,18,3,True,1
+CL0359,33,59895.4,131855.43,Aggressive,Teacher,Education Fund,32,Medium,Low,1.49,1,True,13,2,True,1
+CL0360,73,44893.99,5014.69,Conservative,Doctor,Home Purchase,0,High,Low,6.12,1,True,3,2,False,0
+CL0361,31,79221.86,14431.62,Conservative,Business Owner,Education Fund,34,Medium,Low,5.01,1,True,11,2,False,1
+CL0362,38,29506.52,211555.12,Moderate,Lawyer,Income Generation,27,Medium,Low,5.34,6,True,4,4,True,1
+CL0363,58,64134.53,1997108.97,Moderate,Teacher,Home Purchase,7,Low,Low,1.2,6,True,23,1,False,3
+CL0364,60,25279.46,67023.64,Very Aggressive,Manager,Estate Planning,5,Medium,Low,5.48,12,True,12,3,False,0
+CL0365,43,91739.72,104478.43,Conservative,Doctor,Wealth Growth,22,Medium,Medium,8.63,6,True,3,1,True,1
+CL0366,41,137796.22,188303.21,Aggressive,Lawyer,Retirement,24,Medium,Medium,9.36,1,True,14,2,True,2
+CL0367,27,69951.33,16855.31,Aggressive,Manager,Retirement,38,Medium,Low,2.5,3,False,4,1,True,1
+CL0368,35,118335.78,1165589.44,Aggressive,Lawyer,Home Purchase,30,Medium,Medium,4.01,1,False,15,2,True,1
+CL0369,45,50220.94,232005.36,Conservative,Executive,Education Fund,20,High,Low,4.49,1,True,25,4,True,1
+CL0370,34,33127.27,735291.99,Moderate,Business Owner,Retirement,31,Low,Low,5.12,1,True,14,0,False,0
+CL0371,51,85724.74,85604.55,Moderate,Manager,Estate Planning,14,High,Medium,5.2,6,True,23,0,True,2
+CL0372,57,132149.47,28633.25,Aggressive,Business Owner,Retirement,8,Low,Medium,6.88,3,True,30,1,False,4
+CL0373,28,75264.08,456943.74,Moderate,Lawyer,Estate Planning,37,Low,Low,3.39,12,True,8,1,True,1
+CL0374,37,35178.03,70729.68,Aggressive,Manager,Retirement,28,Low,Low,7.77,3,True,17,3,True,1
+CL0375,47,124380.16,278831.49,Moderate,Manager,Retirement,18,High,Medium,6.84,3,False,15,3,True,0
+CL0376,45,32283.72,85215.89,Aggressive,Retired,Home Purchase,20,High,Low,9.96,1,True,25,3,False,2
+CL0377,68,115333.56,124345.25,Aggressive,Executive,Estate Planning,0,Low,Medium,5.85,3,False,28,1,False,0
+CL0378,37,43741.53,5063.44,Very Aggressive,Retired,Retirement,28,Low,Low,4.86,1,True,8,2,True,0
+CL0379,53,28279.4,63920.51,Moderate,Analyst,Estate Planning,12,High,Low,6.78,12,True,23,2,False,0
+CL0380,59,167780.42,323028.94,Moderate,Retired,Retirement,6,Medium,Medium,5.4,6,True,15,2,True,1
+CL0381,41,44186.6,138030.07,Moderate,Executive,Education Fund,24,High,Low,2.37,1,True,21,2,True,0
+CL0382,48,69242.53,105574.81,Moderate,Doctor,Education Fund,17,Medium,Low,3.8,6,True,24,2,False,2
+CL0383,54,40826.84,156150.23,Moderate,Retired,Estate Planning,11,Low,Low,8.9,6,True,20,0,False,1
+CL0384,74,74709.32,538003.95,Moderate,Consultant,Estate Planning,0,Low,Low,5.62,12,False,7,0,True,0
+CL0385,58,22246.16,89136.6,Conservative,Teacher,Education Fund,7,Low,Low,3.29,6,False,21,0,False,0
+CL0386,45,56564.15,177413.24,Conservative,Teacher,Estate Planning,20,Low,Low,2.7,12,False,25,1,False,0
+CL0387,57,120100.24,240752.27,Very Aggressive,Analyst,Estate Planning,8,Low,Medium,5.59,1,False,27,4,True,1
+CL0388,42,70423.6,139898.89,Aggressive,Lawyer,Home Purchase,23,Medium,Low,6.29,3,True,3,2,True,0
+CL0389,58,55279.5,272686.71,Moderate,Analyst,Education Fund,7,High,Low,1.06,3,False,7,4,True,2
+CL0390,42,70419.77,18682.91,Moderate,Consultant,Education Fund,23,Low,Low,2.52,3,True,22,2,True,1
+CL0391,43,27297.74,827933.01,Aggressive,Manager,Income Generation,22,Low,Low,4.46,6,True,9,4,False,0
+CL0392,73,39789.49,412892.6,Conservative,Retired,Wealth Growth,0,Low,Low,2.64,3,True,32,2,False,0
+CL0393,68,88384.8,145872.89,Moderate,Doctor,Income Generation,0,Low,Medium,2.18,6,True,9,3,True,0
+CL0394,28,46999.23,492744.82,Very Aggressive,Consultant,Wealth Growth,37,Low,Low,2.56,6,True,8,1,False,0
+CL0395,31,57035.8,14869.17,Moderate,Consultant,Home Purchase,34,Low,Low,3.79,12,True,2,3,False,2
+CL0396,58,64378.84,73913.82,Aggressive,Manager,Estate Planning,7,Low,Low,8.57,3,False,37,1,True,1
+CL0397,36,28022.78,146226.72,Moderate,Executive,Income Generation,29,High,Low,1.81,12,True,6,2,True,0
+CL0398,62,43694.94,391737.25,Conservative,Engineer,Education Fund,3,Low,Low,3.4,12,True,13,4,True,0
+CL0399,65,43956.32,86884.19,Aggressive,Retired,Wealth Growth,0,Low,Low,2.23,6,True,12,3,False,0
+CL0400,36,18005.12,1410623.71,Moderate,Consultant,Wealth Growth,29,Low,Low,6.12,6,True,5,2,True,1
+CL0401,55,58472.66,24376.82,Moderate,Retired,Income Generation,10,Low,Low,5.54,1,True,16,1,False,2
+CL0402,30,81011.15,113575.59,Aggressive,Retired,Income Generation,35,Low,Medium,1.35,12,True,10,2,False,0
+CL0403,54,23197.25,161280.53,Moderate,Manager,Estate Planning,11,Low,Low,9.99,6,True,34,1,True,1
+CL0404,52,64767.81,201073.9,Moderate,Lawyer,Home Purchase,13,Low,Low,2.01,6,True,7,1,True,3
+CL0405,55,85636.18,187844.85,Aggressive,Engineer,Home Purchase,10,Low,Medium,4.93,3,True,29,1,False,4
+CL0406,35,87217.69,250363.14,Aggressive,Business Owner,Retirement,30,Medium,Medium,3.3,1,False,15,1,True,0
+CL0407,34,56831.77,75987.32,Aggressive,Business Owner,Estate Planning,31,High,Low,6.77,12,True,14,0,False,0
+CL0408,34,100656.44,307614.63,Aggressive,Executive,Education Fund,31,Medium,Medium,3.76,3,True,14,1,False,2
+CL0409,67,67059.94,82961.4,Aggressive,Analyst,Wealth Growth,0,Low,Low,4.79,3,False,8,1,True,0
+CL0410,45,85816.13,32209.5,Conservative,Consultant,Estate Planning,20,Medium,Medium,5.63,3,True,25,1,False,1
+CL0411,44,49097.9,36456.17,Very Aggressive,Consultant,Education Fund,21,Low,Low,2.12,3,True,24,2,True,3
+CL0412,52,130442.58,303900.51,Aggressive,Engineer,Retirement,13,Low,Medium,4.17,6,False,2,4,True,2
+CL0413,26,66398.58,83759.98,Very Aggressive,Lawyer,Wealth Growth,39,Medium,Low,5.48,12,True,1,0,True,0
+CL0414,69,32949.74,229340.7,Moderate,Executive,Estate Planning,0,Low,Low,3.12,12,True,13,1,False,0
+CL0415,52,42759.87,75455.13,Aggressive,Business Owner,Income Generation,13,Low,Low,9.06,6,False,11,4,True,2
+CL0416,31,70062.39,129972.17,Moderate,Manager,Income Generation,34,High,Low,1.93,6,True,7,1,False,0
+CL0417,37,37648.16,80112.77,Moderate,Consultant,Home Purchase,28,Low,Low,2.29,1,True,17,1,True,1
+CL0418,60,46917.56,590780.37,Aggressive,Analyst,Income Generation,5,Medium,Low,7.09,12,True,39,0,True,0
+CL0419,41,65121.35,505980.72,Aggressive,Executive,Estate Planning,24,High,Low,2.47,12,True,14,4,True,2
+CL0420,36,28137.19,151888.44,Conservative,Analyst,Income Generation,29,Medium,Low,1.89,12,False,16,3,False,0
+CL0421,53,120161.34,445618.7,Moderate,Retired,Estate Planning,12,Medium,Medium,1.25,1,True,33,2,False,0
+CL0422,69,90165.48,196722.45,Conservative,Consultant,Income Generation,0,Low,Medium,8.25,1,True,14,2,False,0
+CL0423,29,44435.51,113661.71,Moderate,Lawyer,Income Generation,36,High,Low,4.4,3,True,2,3,False,1
+CL0424,65,112574.58,466096.26,Moderate,Business Owner,Retirement,0,Low,Medium,3.75,1,True,10,1,True,0
+CL0425,61,34775.52,162774.13,Moderate,Business Owner,Income Generation,4,Low,Low,1.31,1,False,6,4,False,0
+CL0426,50,72445.07,46774.62,Conservative,Doctor,Estate Planning,15,Medium,Low,3.49,3,True,30,1,False,2
+CL0427,39,64664.34,303410.91,Aggressive,Analyst,Estate Planning,26,Medium,Low,2.8,1,True,19,2,False,1
+CL0428,29,41350.56,143862.18,Aggressive,Teacher,Wealth Growth,36,Medium,Low,7.65,12,False,9,0,False,0
+CL0429,50,21836.33,5438.23,Moderate,Business Owner,Estate Planning,15,High,Low,8.21,3,True,18,2,True,0
+CL0430,30,55820.75,741561.51,Aggressive,Consultant,Income Generation,35,High,Low,6.73,6,True,7,2,True,0
+CL0431,33,50932.69,40534.32,Very Aggressive,Manager,Home Purchase,32,Medium,Low,4.77,3,True,6,3,True,2
+CL0432,28,84658.81,613539.35,Aggressive,Manager,Income Generation,37,High,Medium,1.71,3,True,8,4,True,0
+CL0433,55,31707.05,36433.68,Conservative,Doctor,Wealth Growth,10,Medium,Low,8.43,3,False,14,1,True,2
+CL0434,45,49059.15,723585.99,Very Aggressive,Lawyer,Wealth Growth,20,Low,Low,7.95,12,True,17,1,False,2
+CL0435,46,22280.44,597769.02,Very Aggressive,Retired,Wealth Growth,19,Low,Low,4.6,6,False,26,1,False,0
+CL0436,26,99069.67,303032.01,Conservative,Lawyer,Retirement,39,Medium,Medium,5.14,6,False,6,3,True,1
+CL0437,37,76568.16,33807.57,Conservative,Analyst,Wealth Growth,28,Medium,Low,7.86,3,False,13,0,True,2
+CL0438,64,45386.19,257443.77,Moderate,Lawyer,Retirement,1,Medium,Low,1.81,12,True,39,3,True,0
+CL0439,64,45826.68,231877.79,Moderate,Engineer,Home Purchase,1,Low,Low,8.1,12,True,5,3,False,0
+CL0440,50,36157.11,139530.88,Moderate,Lawyer,Estate Planning,15,High,Low,6.23,1,False,17,2,True,2
+CL0441,42,109572.42,156292.15,Aggressive,Teacher,Estate Planning,23,Low,Medium,4.0,1,False,19,2,True,0
+CL0442,34,50549.12,215754.9,Aggressive,Consultant,Retirement,31,Low,Low,5.03,1,True,14,2,True,1
+CL0443,72,38939.25,61502.26,Conservative,Engineer,Home Purchase,0,Medium,Low,2.85,12,False,38,2,False,0
+CL0444,30,64788.11,419326.87,Aggressive,Lawyer,Education Fund,35,High,Low,7.15,6,True,10,2,True,1
+CL0445,72,66851.98,49240.59,Moderate,Consultant,Education Fund,0,Low,Low,1.31,3,True,26,2,False,0
+CL0446,46,80332.37,342383.43,Moderate,Retired,Wealth Growth,19,Low,Medium,2.36,6,False,26,2,True,0
+CL0447,28,43107.09,244073.43,Very Aggressive,Engineer,Income Generation,37,Medium,Low,5.24,3,True,8,0,False,0
+CL0448,38,192722.33,122618.86,Very Aggressive,Consultant,Retirement,27,Medium,Medium,5.86,1,False,18,2,False,1
+CL0449,68,29556.95,122208.6,Moderate,Doctor,Education Fund,0,Medium,Low,3.72,12,False,17,3,True,0
+CL0450,69,110063.95,54027.92,Moderate,Consultant,Retirement,0,Low,Medium,1.99,3,True,17,0,True,0
+CL0451,48,98409.35,846357.62,Aggressive,Manager,Estate Planning,17,High,Medium,7.23,3,True,18,2,False,2
+CL0452,59,22185.67,131836.12,Aggressive,Engineer,Wealth Growth,6,Medium,Low,9.0,1,True,27,1,True,1
+CL0453,50,72437.28,95421.85,Aggressive,Teacher,Home Purchase,15,Low,Low,4.3,12,True,30,5,True,1
+CL0454,72,36073.58,17985.92,Conservative,Lawyer,Retirement,0,Medium,Low,2.94,3,True,9,2,False,0
+CL0455,38,57670.74,58158.01,Moderate,Business Owner,Retirement,27,Low,Low,1.16,6,True,18,3,True,1
+CL0456,65,94610.62,146763.13,Conservative,Analyst,Education Fund,0,High,Medium,4.07,12,False,30,5,False,0
+CL0457,57,49373.23,274142.46,Aggressive,Manager,Home Purchase,8,Medium,Low,7.86,6,True,32,4,True,1
+CL0458,44,34944.36,564142.18,Aggressive,Manager,Wealth Growth,21,Medium,Low,4.35,3,False,8,0,False,0
+CL0459,32,21244.51,51932.28,Moderate,Analyst,Education Fund,33,Medium,Low,8.28,1,False,12,1,True,1
+CL0460,29,62445.74,108852.75,Aggressive,Consultant,Education Fund,36,Medium,Low,4.23,3,True,9,3,True,2
+CL0461,50,124590.57,91730.11,Very Aggressive,Lawyer,Home Purchase,15,Medium,Medium,1.95,12,False,23,1,True,3
+CL0462,36,51854.53,973958.71,Aggressive,Executive,Income Generation,29,High,Low,9.28,1,False,16,4,False,1
+CL0463,57,76537.26,533057.93,Moderate,Manager,Home Purchase,8,High,Low,9.21,6,True,21,2,True,0
+CL0464,67,178536.34,71392.04,Moderate,Engineer,Home Purchase,0,Medium,Medium,3.52,3,True,8,4,True,0
+CL0465,72,89918.41,142722.07,Conservative,Doctor,Wealth Growth,0,Medium,Medium,8.17,3,False,17,2,True,0
+CL0466,53,95797.36,101981.7,Moderate,Business Owner,Income Generation,12,Low,Medium,4.82,12,False,33,4,True,1
+CL0467,42,114867.26,87559.39,Moderate,Doctor,Wealth Growth,23,Low,Medium,7.61,3,False,12,0,False,1
+CL0468,53,25166.41,212307.71,Conservative,Business Owner,Wealth Growth,12,Medium,Low,1.29,6,True,33,2,False,2
+CL0469,47,29852.41,1257860.09,Conservative,Analyst,Retirement,18,Low,Low,3.39,12,False,10,3,True,2
+CL0470,35,67789.5,178749.61,Aggressive,Teacher,Retirement,30,High,Low,5.65,12,True,12,0,False,1
+CL0471,43,58175.7,19847.04,Aggressive,Executive,Education Fund,22,Low,Low,3.49,1,True,1,3,True,2
+CL0472,31,52215.54,159991.44,Conservative,Manager,Education Fund,34,High,Low,7.94,1,True,11,1,False,2
+CL0473,37,40293.15,365403.62,Aggressive,Lawyer,Retirement,28,Medium,Low,6.65,1,False,16,4,True,1
+CL0474,35,56266.64,126290.35,Aggressive,Business Owner,Income Generation,30,High,Low,5.14,6,False,6,3,True,1
+CL0475,42,91972.29,443622.67,Moderate,Lawyer,Estate Planning,23,Low,Medium,3.65,6,False,14,2,True,2
+CL0476,26,33710.83,221304.72,Moderate,Consultant,Retirement,39,Medium,Low,6.04,1,True,6,1,True,1
+CL0477,40,83566.05,128965.18,Aggressive,Business Owner,Income Generation,25,Medium,Medium,9.21,3,True,18,2,True,0
+CL0478,38,38363.92,26189.2,Very Aggressive,Manager,Estate Planning,27,Medium,Low,3.45,3,True,18,4,True,1
+CL0479,30,65238.13,217915.17,Moderate,Business Owner,Education Fund,35,Low,Low,6.45,1,True,6,3,True,0
+CL0480,62,48873.94,7661.18,Moderate,Doctor,Home Purchase,3,High,Low,2.55,12,True,12,3,False,0
+CL0481,42,182882.09,56113.36,Moderate,Business Owner,Estate Planning,23,Low,Medium,7.1,6,False,22,1,True,0
+CL0482,52,69906.84,359807.1,Aggressive,Teacher,Income Generation,13,Low,Low,8.78,12,True,2,1,True,0
+CL0483,66,74430.35,1210393.73,Conservative,Teacher,Retirement,0,High,Low,4.49,1,False,24,0,False,0
+CL0484,44,103368.28,84331.74,Conservative,Engineer,Wealth Growth,21,Low,Medium,2.19,1,False,13,2,False,0
+CL0485,59,104463.1,43838.64,Conservative,Lawyer,Home Purchase,6,Low,Medium,4.17,6,True,10,2,False,2
+CL0486,66,80754.19,20539.39,Moderate,Manager,Income Generation,0,Low,Medium,3.72,3,False,1,4,True,0
+CL0487,46,48280.41,109779.05,Conservative,Consultant,Retirement,19,Low,Low,7.35,6,True,5,4,False,1
+CL0488,57,57433.99,646616.61,Conservative,Consultant,Estate Planning,8,Low,Low,4.75,12,True,4,1,False,1
+CL0489,43,79821.5,684626.8,Aggressive,Lawyer,Estate Planning,22,Medium,Low,8.94,1,True,15,2,True,1
+CL0490,68,110496.07,130601.77,Moderate,Executive,Income Generation,0,High,Medium,3.58,1,True,6,0,False,0
+CL0491,53,94726.11,4294439.67,Moderate,Analyst,Home Purchase,12,Low,Medium,3.59,1,False,16,1,True,1
+CL0492,42,35326.49,221586.02,Moderate,Consultant,Education Fund,23,Medium,Low,6.39,12,False,10,5,True,0
+CL0493,29,24257.46,117030.01,Very Aggressive,Doctor,Home Purchase,36,Low,Low,1.88,1,True,9,0,True,1
+CL0494,55,67919.45,739120.89,Conservative,Engineer,Education Fund,10,Low,Low,1.49,6,False,9,1,True,3
+CL0495,58,81175.42,83403.31,Conservative,Retired,Home Purchase,7,Low,Medium,7.08,1,True,13,1,False,0
+CL0496,43,117654.53,26501.73,Conservative,Lawyer,Retirement,22,High,Medium,9.23,1,False,23,0,False,0
+CL0497,66,62242.18,15411.52,Conservative,Doctor,Wealth Growth,0,High,Low,4.89,6,False,6,2,False,0
+CL0498,31,23239.74,236520.23,Moderate,Manager,Home Purchase,34,Low,Low,6.2,12,True,11,2,True,1
+CL0499,64,106863.24,187189.14,Conservative,Engineer,Estate Planning,1,High,Medium,1.96,1,True,2,3,False,0
+CL0500,73,28901.8,98133.8,Conservative,Lawyer,Home Purchase,0,Low,Low,6.79,6,False,22,3,True,0
+CL0501,61,32283.53,1012438.21,Moderate,Engineer,Wealth Growth,4,Medium,Low,5.78,3,True,27,1,False,0
+CL0502,37,33414.45,1041799.58,Moderate,Consultant,Home Purchase,28,Medium,Low,8.76,3,True,17,1,True,0
+CL0503,52,59509.2,1093389.63,Moderate,Consultant,Income Generation,13,High,Low,8.8,1,True,15,2,True,1
+CL0504,26,70233.46,127888.87,Conservative,Teacher,Home Purchase,39,Low,Low,8.99,3,True,6,7,True,0
+CL0505,62,97753.75,262931.24,Conservative,Executive,Estate Planning,3,Low,Medium,4.41,12,False,19,1,False,0
+CL0506,70,51091.34,14477.31,Aggressive,Consultant,Retirement,0,Low,Low,8.24,3,True,15,2,False,0
+CL0507,71,82355.7,222020.23,Conservative,Consultant,Income Generation,0,Medium,Medium,1.35,6,True,5,2,True,0
+CL0508,61,69537.82,72111.25,Conservative,Executive,Income Generation,4,Low,Low,2.5,3,True,23,0,True,0
+CL0509,37,53646.82,75085.96,Aggressive,Retired,Estate Planning,28,Medium,Low,8.35,6,False,13,2,False,1
+CL0510,65,82757.2,23075.73,Moderate,Doctor,Wealth Growth,0,Low,Medium,8.53,3,False,37,3,True,0
+CL0511,74,54922.89,350253.54,Moderate,Retired,Education Fund,0,Low,Low,2.85,1,True,5,3,True,0
+CL0512,57,177522.93,20058.73,Moderate,Consultant,Income Generation,8,Low,Medium,1.14,6,False,14,2,True,0
+CL0513,34,47149.27,42307.35,Aggressive,Executive,Home Purchase,31,Medium,Low,1.67,3,False,4,4,False,1
+CL0514,43,27997.4,507728.06,Conservative,Engineer,Education Fund,22,Low,Low,9.31,12,True,23,3,True,1
+CL0515,38,63366.92,282318.97,Moderate,Doctor,Income Generation,27,Low,Low,1.25,3,True,18,2,False,0
+CL0516,61,65637.32,98985.86,Moderate,Lawyer,Income Generation,4,High,Low,2.1,12,False,26,1,True,0
+CL0517,74,57386.85,200498.37,Conservative,Doctor,Education Fund,0,Medium,Low,2.46,12,True,9,5,True,0
+CL0518,59,91247.32,225470.07,Moderate,Analyst,Retirement,6,Low,Medium,3.76,6,True,31,2,True,0
+CL0519,30,87575.19,20099.76,Aggressive,Analyst,Education Fund,35,Low,Medium,6.66,6,True,10,0,False,1
+CL0520,48,103472.25,84466.34,Moderate,Executive,Retirement,17,Low,Medium,9.66,3,False,28,1,True,2
+CL0521,55,31173.41,141727.14,Conservative,Business Owner,Home Purchase,10,Low,Low,9.23,6,True,1,2,True,3
+CL0522,50,52976.84,293608.52,Moderate,Retired,Home Purchase,15,Low,Low,7.84,12,False,24,2,False,1
+CL0523,29,69057.84,192527.16,Very Aggressive,Consultant,Estate Planning,36,High,Low,3.2,6,True,9,3,False,1
+CL0524,53,40530.92,514516.04,Aggressive,Consultant,Retirement,12,Low,Low,2.29,3,False,25,3,True,0
+CL0525,62,58961.46,71478.06,Moderate,Business Owner,Income Generation,3,Low,Low,3.9,1,False,22,2,False,0
+CL0526,50,48197.54,1285407.21,Moderate,Analyst,Wealth Growth,15,Low,Low,7.03,1,True,30,0,True,1
+CL0527,71,39961.4,1571531.71,Moderate,Lawyer,Education Fund,0,High,Low,6.93,1,True,28,1,True,0
+CL0528,73,22318.52,368340.11,Very Aggressive,Consultant,Retirement,0,Medium,Low,1.58,1,True,3,1,True,0
+CL0529,26,77429.92,678201.28,Moderate,Engineer,Estate Planning,39,Low,Low,7.03,12,False,3,3,True,1
+CL0530,44,63171.21,111010.98,Moderate,Manager,Wealth Growth,21,High,Low,3.21,1,False,24,1,True,0
+CL0531,55,69842.99,34084.1,Conservative,Teacher,Income Generation,10,High,Low,9.48,1,True,21,1,True,1
+CL0532,72,114094.42,169842.52,Conservative,Analyst,Retirement,0,Low,Medium,2.15,6,True,22,4,True,0
+CL0533,45,77270.09,74664.66,Very Aggressive,Analyst,Education Fund,20,High,Low,2.77,3,True,25,3,True,1
+CL0534,40,69292.96,364770.49,Aggressive,Doctor,Wealth Growth,25,Low,Low,6.44,1,True,20,2,True,1
+CL0535,42,68569.94,655224.83,Moderate,Doctor,Education Fund,23,Low,Low,9.05,6,True,7,1,False,1
+CL0536,67,52502.1,212226.88,Conservative,Doctor,Estate Planning,0,Medium,Low,3.71,1,False,23,3,True,0
+CL0537,48,71623.05,38720.73,Moderate,Teacher,Education Fund,17,Low,Low,3.29,1,True,18,2,True,1
+CL0538,28,30007.55,18809.97,Aggressive,Lawyer,Home Purchase,37,Low,Low,1.91,6,True,8,1,True,0
+CL0539,68,62098.29,706141.42,Aggressive,Lawyer,Education Fund,0,Low,Low,1.32,1,False,4,6,False,0
+CL0540,55,18000.7,865400.02,Moderate,Consultant,Education Fund,10,Medium,Low,8.84,6,True,3,1,True,1
+CL0541,38,63882.68,482717.86,Very Aggressive,Business Owner,Education Fund,27,High,Low,8.5,6,True,18,1,True,2
+CL0542,48,22138.92,72413.34,Conservative,Analyst,Wealth Growth,17,Low,Low,5.47,12,True,28,4,True,0
+CL0543,54,38735.59,70927.89,Moderate,Executive,Wealth Growth,11,Medium,Low,8.8,1,False,4,1,True,2
+CL0544,50,31084.26,221454.27,Conservative,Manager,Home Purchase,15,Low,Low,9.65,3,False,30,1,False,0
+CL0545,50,254193.61,227300.86,Aggressive,Teacher,Retirement,15,Low,High,6.51,1,True,9,2,True,0
+CL0546,35,45839.53,4116.06,Conservative,Lawyer,Education Fund,30,Low,Low,8.44,1,True,15,5,True,2
+CL0547,42,142517.0,50499.1,Moderate,Retired,Home Purchase,23,Medium,Medium,5.05,1,True,4,4,False,3
+CL0548,62,47928.54,221184.16,Very Aggressive,Lawyer,Retirement,3,Medium,Low,7.36,12,True,4,5,True,0
+CL0549,33,56996.54,1555434.72,Moderate,Lawyer,Estate Planning,32,Low,Low,8.42,1,True,6,1,False,3
+CL0550,49,38218.68,594080.6,Conservative,Lawyer,Home Purchase,16,Medium,Low,3.81,6,True,29,1,True,0
+CL0551,67,82477.55,108631.63,Aggressive,Manager,Estate Planning,0,Low,Medium,1.35,1,True,17,3,True,0
+CL0552,27,64147.98,1703051.08,Aggressive,Consultant,Wealth Growth,38,High,Low,4.96,3,True,7,2,False,1
+CL0553,54,96041.59,191779.11,Very Aggressive,Consultant,Home Purchase,11,Low,Medium,4.2,1,True,17,1,True,1
+CL0554,46,115066.99,230556.43,Aggressive,Consultant,Income Generation,19,Low,Medium,1.99,6,True,7,3,False,0
+CL0555,45,87146.54,259934.44,Moderate,Retired,Home Purchase,20,Medium,Medium,6.05,3,False,18,4,True,2
+CL0556,64,59712.12,1274824.72,Conservative,Analyst,Education Fund,1,Low,Low,6.59,12,False,10,1,False,0
+CL0557,67,65675.77,280213.65,Conservative,Consultant,Income Generation,0,Medium,Low,4.1,12,False,5,3,True,0
+CL0558,71,59599.68,124780.73,Conservative,Business Owner,Estate Planning,0,Low,Low,3.94,6,True,10,0,False,0
+CL0559,51,40269.63,273597.54,Moderate,Business Owner,Home Purchase,14,Low,Low,4.67,1,True,22,2,True,1
+CL0560,32,27330.6,41594.33,Very Aggressive,Executive,Wealth Growth,33,Medium,Low,5.65,6,False,12,1,True,2
+CL0561,26,78206.18,68043.99,Moderate,Executive,Retirement,39,Medium,Low,2.42,1,False,6,4,False,0
+CL0562,72,54090.27,64422.52,Moderate,Retired,Estate Planning,0,Medium,Low,6.62,12,False,13,3,True,0
+CL0563,59,60732.35,167054.5,Moderate,Consultant,Estate Planning,6,Low,Low,1.28,1,False,7,3,False,1
+CL0564,28,83147.4,196439.82,Moderate,Executive,Education Fund,37,Low,Medium,8.7,1,True,8,0,True,1
+CL0565,36,61153.35,22397.69,Very Aggressive,Teacher,Education Fund,29,Low,Low,4.74,6,True,16,2,False,1
+CL0566,56,61551.55,338847.29,Aggressive,Engineer,Wealth Growth,9,Medium,Low,8.69,12,False,4,0,True,1
+CL0567,62,169262.68,251423.43,Conservative,Analyst,Home Purchase,3,High,Medium,8.55,3,False,35,1,True,0
+CL0568,71,47670.95,324455.81,Aggressive,Retired,Retirement,0,Low,Low,9.22,1,True,7,2,True,0
+CL0569,72,142058.92,49854.72,Aggressive,Consultant,Retirement,0,Low,Medium,3.61,3,True,6,1,True,0
+CL0570,28,188330.87,1530269.47,Aggressive,Analyst,Education Fund,37,Low,Medium,6.83,12,True,8,3,False,0
+CL0571,67,59047.49,368032.36,Moderate,Engineer,Estate Planning,0,High,Low,3.48,6,True,35,3,False,0
+CL0572,66,103099.29,72232.55,Moderate,Teacher,Education Fund,0,Low,Medium,1.4,1,True,25,1,False,0
+CL0573,62,47173.64,1157783.71,Moderate,Teacher,Retirement,3,Medium,Low,7.92,3,True,29,3,True,0
+CL0574,41,83239.48,95263.45,Aggressive,Consultant,Income Generation,24,Medium,Medium,2.52,3,False,21,2,True,1
+CL0575,30,159412.3,444938.95,Moderate,Retired,Home Purchase,35,Low,Medium,9.14,1,False,10,3,False,0
+CL0576,27,89180.39,64252.15,Aggressive,Executive,Estate Planning,38,Low,Medium,9.84,12,True,5,0,False,2
+CL0577,54,35602.92,269763.79,Very Aggressive,Doctor,Income Generation,11,Medium,Low,2.38,1,True,13,2,False,0
+CL0578,44,21759.99,128538.63,Aggressive,Analyst,Education Fund,21,Low,Low,6.94,6,False,22,5,True,2
+CL0579,35,22614.1,526575.17,Aggressive,Retired,Estate Planning,30,Low,Low,7.24,6,True,14,2,False,1
+CL0580,55,95691.3,51491.46,Conservative,Consultant,Home Purchase,10,Low,Medium,4.03,3,True,34,2,False,0
+CL0581,42,111433.83,87743.98,Aggressive,Engineer,Home Purchase,23,High,Medium,7.99,12,False,10,1,True,2
+CL0582,57,69547.57,81510.38,Conservative,Doctor,Wealth Growth,8,High,Low,2.25,1,True,32,4,False,0
+CL0583,63,30428.13,392924.24,Aggressive,Lawyer,Wealth Growth,2,Low,Low,9.69,1,True,7,2,True,0
+CL0584,58,50374.28,200253.46,Moderate,Doctor,Education Fund,7,Low,Low,6.0,12,True,15,6,True,1
+CL0585,40,170991.0,30869.03,Very Aggressive,Doctor,Estate Planning,25,Medium,Medium,9.15,12,True,1,3,False,3
+CL0586,50,59807.94,1068328.72,Moderate,Doctor,Education Fund,15,High,Low,6.97,3,True,2,2,True,0
+CL0587,45,70619.17,61278.68,Moderate,Teacher,Estate Planning,20,Low,Low,2.14,3,False,25,2,False,1
+CL0588,29,95779.0,25705.37,Aggressive,Lawyer,Retirement,36,Low,Medium,8.88,1,False,9,2,True,1
+CL0589,49,87794.06,41010.69,Conservative,Engineer,Income Generation,16,High,Medium,1.95,6,True,10,1,False,1
+CL0590,49,43724.54,7032.1,Moderate,Engineer,Income Generation,16,Low,Low,1.47,6,True,29,2,True,0
+CL0591,30,48971.69,386726.05,Conservative,Retired,Income Generation,35,Low,Low,4.06,12,True,7,1,True,0
+CL0592,30,26440.53,46700.4,Moderate,Executive,Wealth Growth,35,Low,Low,3.85,12,True,10,1,True,2
+CL0593,61,50125.96,969695.35,Aggressive,Business Owner,Home Purchase,4,Low,Low,8.87,12,True,16,0,False,0
+CL0594,41,39852.73,117021.72,Aggressive,Executive,Home Purchase,24,High,Low,7.54,1,False,21,0,False,0
+CL0595,59,72150.58,175759.67,Aggressive,Teacher,Wealth Growth,6,Low,Low,1.04,12,True,29,0,True,0
+CL0596,29,111696.06,461242.07,Aggressive,Teacher,Retirement,36,Medium,Medium,4.24,1,True,9,3,False,1
+CL0597,64,53407.07,128440.57,Conservative,Manager,Education Fund,1,Low,Low,5.48,6,False,31,1,False,0
+CL0598,44,117639.55,146965.04,Conservative,Manager,Estate Planning,21,High,Medium,5.45,1,True,9,1,True,0
+CL0599,69,93691.5,20162.07,Aggressive,Business Owner,Education Fund,0,Low,Medium,1.16,1,False,21,2,True,0
+CL0600,36,36754.85,360265.94,Conservative,Manager,Wealth Growth,29,Low,Low,5.62,3,True,12,7,False,2
+CL0601,49,81488.0,271077.46,Moderate,Business Owner,Education Fund,16,Low,Medium,7.27,12,True,29,0,False,0
+CL0602,68,93586.99,190173.6,Conservative,Lawyer,Education Fund,0,Low,Medium,4.86,1,True,4,5,True,0
+CL0603,50,174818.49,92622.06,Aggressive,Lawyer,Estate Planning,15,Low,Medium,8.67,12,False,6,3,False,1
+CL0604,40,101089.02,5305.33,Aggressive,Engineer,Education Fund,25,Low,Medium,8.11,3,True,1,3,True,0
+CL0605,35,73184.0,28481.27,Aggressive,Lawyer,Estate Planning,30,Medium,Low,2.54,6,True,15,3,True,4
+CL0606,72,85963.16,1172276.57,Conservative,Analyst,Wealth Growth,0,High,Medium,9.61,1,True,26,3,True,0
+CL0607,68,37915.05,12642.35,Very Aggressive,Doctor,Education Fund,0,Low,Low,5.07,12,False,8,2,False,0
+CL0608,38,87115.99,217016.48,Aggressive,Retired,Home Purchase,27,Medium,Medium,3.42,6,False,18,1,False,0
+CL0609,49,51164.06,23988.25,Conservative,Lawyer,Estate Planning,16,Medium,Low,4.73,3,False,28,1,False,2
+CL0610,40,78486.17,113211.4,Aggressive,Executive,Estate Planning,25,Medium,Low,9.26,12,True,20,2,False,2
+CL0611,54,51469.4,76300.07,Moderate,Lawyer,Education Fund,11,High,Low,1.86,12,True,12,0,False,2
+CL0612,63,64336.49,147023.47,Aggressive,Lawyer,Wealth Growth,2,Medium,Low,7.89,6,False,14,1,False,0
+CL0613,41,85612.55,153071.06,Conservative,Executive,Education Fund,24,High,Medium,9.95,1,True,1,1,True,0
+CL0614,34,111895.72,596253.2,Aggressive,Doctor,Wealth Growth,31,Low,Medium,4.24,12,True,14,3,True,1
+CL0615,59,108612.89,136458.49,Moderate,Executive,Home Purchase,6,Low,Medium,2.41,3,True,8,5,False,2
+CL0616,38,57655.74,540970.06,Very Aggressive,Retired,Home Purchase,27,Medium,Low,7.07,3,False,7,4,False,1
+CL0617,73,25372.1,24459.19,Moderate,Lawyer,Estate Planning,0,Low,Low,6.34,6,True,9,5,True,0
+CL0618,65,57685.97,335066.58,Conservative,Lawyer,Retirement,0,Low,Low,3.53,3,True,18,2,True,0
+CL0619,27,52455.85,252435.74,Aggressive,Executive,Income Generation,38,Low,Low,8.86,1,False,7,2,True,2
+CL0620,61,54638.16,79605.47,Conservative,Engineer,Home Purchase,4,Low,Low,5.47,3,False,10,3,True,0
+CL0621,34,53762.19,535817.32,Very Aggressive,Engineer,Home Purchase,31,High,Low,1.95,3,True,14,1,True,0
+CL0622,25,68630.72,640745.15,Very Aggressive,Consultant,Income Generation,40,Medium,Low,8.51,12,True,5,2,True,0
+CL0623,69,93435.71,78533.95,Aggressive,Business Owner,Home Purchase,0,Low,Medium,6.46,6,True,24,1,True,0
+CL0624,73,21227.38,19663.29,Conservative,Retired,Wealth Growth,0,Medium,Low,2.92,6,False,14,0,True,0
+CL0625,28,29378.57,201639.15,Moderate,Business Owner,Home Purchase,37,High,Low,4.9,3,True,8,1,True,1
+CL0626,43,28345.66,160370.47,Conservative,Lawyer,Estate Planning,22,Low,Low,2.29,12,True,19,1,False,0
+CL0627,39,133467.81,54927.98,Aggressive,Teacher,Estate Planning,26,Medium,Medium,3.78,6,True,19,1,True,2
+CL0628,44,34180.66,9888.94,Moderate,Doctor,Estate Planning,21,Medium,Low,8.06,1,True,24,3,False,1
+CL0629,72,96237.52,131285.48,Aggressive,Engineer,Income Generation,0,Medium,Medium,7.22,1,False,36,2,True,0
+CL0630,36,73445.98,609304.37,Aggressive,Consultant,Retirement,29,Low,Low,6.92,6,True,8,3,True,1
+CL0631,37,139513.61,1039536.25,Aggressive,Manager,Income Generation,28,Low,Medium,1.49,6,True,17,0,True,0
+CL0632,26,40834.86,345027.57,Aggressive,Teacher,Retirement,39,High,Low,4.25,6,True,6,2,False,0
+CL0633,50,42103.18,194400.77,Conservative,Lawyer,Income Generation,15,Low,Low,5.84,6,True,30,1,True,1
+CL0634,29,86394.05,68275.77,Moderate,Executive,Wealth Growth,36,Low,Medium,8.72,3,True,9,2,False,0
+CL0635,56,68065.85,146536.67,Moderate,Business Owner,Wealth Growth,9,Medium,Low,4.21,12,True,2,2,False,1
+CL0636,63,51870.42,647312.5,Moderate,Analyst,Income Generation,2,Low,Low,2.11,1,False,7,4,True,0
+CL0637,56,27320.79,121898.7,Moderate,Analyst,Home Purchase,9,Low,Low,9.71,6,False,10,2,False,1
+CL0638,51,32173.84,596609.19,Moderate,Lawyer,Wealth Growth,14,Medium,Low,8.05,1,True,31,1,True,0
+CL0639,29,66008.48,310200.59,Aggressive,Lawyer,Education Fund,36,Low,Low,9.28,3,True,9,2,True,0
+CL0640,52,56670.75,52076.88,Conservative,Lawyer,Estate Planning,13,High,Low,8.06,12,True,14,2,False,2
+CL0641,74,34096.26,27314.37,Conservative,Retired,Retirement,0,Medium,Low,4.99,1,False,15,4,True,0
+CL0642,28,33277.58,103480.57,Very Aggressive,Consultant,Retirement,37,Low,Low,6.39,6,True,8,3,True,0
+CL0643,74,133780.75,825830.13,Moderate,Teacher,Wealth Growth,0,Medium,Medium,5.98,3,True,14,1,False,0
+CL0644,41,114145.63,173900.59,Moderate,Executive,Home Purchase,24,Medium,Medium,5.74,6,False,21,1,False,1
+CL0645,47,40130.68,114599.76,Moderate,Retired,Retirement,18,Medium,Low,1.97,3,False,8,2,True,1
+CL0646,46,44242.39,426356.52,Conservative,Executive,Retirement,19,High,Low,9.88,3,True,16,1,False,2
+CL0647,46,70559.85,578743.67,Aggressive,Lawyer,Home Purchase,19,Low,Low,5.68,1,False,25,3,True,2
+CL0648,54,41286.41,86590.15,Aggressive,Doctor,Education Fund,11,Medium,Low,7.19,12,True,9,3,False,1
+CL0649,74,13400.54,485749.12,Moderate,Retired,Estate Planning,0,Medium,Low,6.03,12,True,12,4,True,0
+CL0650,36,47172.28,1217778.73,Aggressive,Lawyer,Home Purchase,29,Low,Low,3.71,12,True,5,2,True,0
+CL0651,37,64464.2,124412.24,Aggressive,Executive,Estate Planning,28,Medium,Low,3.63,3,True,17,2,True,1
+CL0652,31,37097.91,60997.79,Aggressive,Retired,Retirement,34,Low,Low,5.69,3,True,11,3,True,1
+CL0653,33,57414.32,102701.18,Aggressive,Business Owner,Education Fund,32,High,Low,5.65,3,True,13,2,False,1
+CL0654,59,45981.89,825449.19,Moderate,Engineer,Home Purchase,6,Low,Low,3.28,1,False,9,2,True,3
+CL0655,39,38624.86,359529.66,Moderate,Analyst,Income Generation,26,Low,Low,3.98,1,True,5,3,True,0
+CL0656,45,154653.69,141977.65,Moderate,Manager,Wealth Growth,20,High,Medium,3.6,6,False,22,3,False,0
+CL0657,26,51792.64,5554.38,Moderate,Doctor,Estate Planning,39,Medium,Low,8.22,6,True,1,3,False,0
+CL0658,54,98457.24,129875.05,Very Aggressive,Consultant,Estate Planning,11,High,Medium,7.47,12,False,20,1,False,1
+CL0659,52,161141.42,351807.25,Moderate,Lawyer,Estate Planning,13,Low,Medium,6.56,12,True,5,0,True,1
+CL0660,65,44322.56,312593.72,Moderate,Executive,Retirement,0,High,Low,6.77,12,True,5,1,False,0
+CL0661,30,112530.95,353628.6,Moderate,Teacher,Retirement,35,High,Medium,8.38,1,True,8,1,True,1
+CL0662,67,118845.52,1175969.35,Moderate,Engineer,Income Generation,0,Medium,Medium,9.41,1,True,1,1,True,0
+CL0663,58,67136.83,159111.76,Conservative,Consultant,Retirement,7,Low,Low,9.86,12,False,36,3,False,1
+CL0664,70,82173.18,183562.0,Conservative,Doctor,Wealth Growth,0,Medium,Medium,5.29,6,True,3,5,True,0
+CL0665,56,26054.4,469713.67,Moderate,Analyst,Wealth Growth,9,Low,Low,8.11,12,True,35,1,False,1
+CL0666,35,52620.22,461579.84,Aggressive,Executive,Education Fund,30,Low,Low,2.1,12,True,3,2,True,1
+CL0667,72,33856.8,171301.81,Conservative,Retired,Estate Planning,0,Low,Low,2.7,1,True,25,4,False,0
+CL0668,50,43022.89,87734.77,Aggressive,Analyst,Education Fund,15,Low,Low,5.08,6,True,10,2,True,0
+CL0669,38,84326.54,44422.39,Aggressive,Manager,Estate Planning,27,Low,Medium,1.69,12,True,18,4,False,4
+CL0670,66,110363.97,305233.94,Very Aggressive,Teacher,Education Fund,0,Low,Medium,6.16,12,False,5,3,True,0
+CL0671,55,39828.22,36977.61,Conservative,Doctor,Education Fund,10,Low,Low,7.89,3,False,17,1,True,2
+CL0672,48,123629.38,35444.44,Aggressive,Manager,Education Fund,17,Low,Medium,8.96,3,False,3,2,True,0
+CL0673,64,33434.3,26552.7,Aggressive,Lawyer,Retirement,1,Medium,Low,2.24,1,True,32,1,False,0
+CL0674,67,75753.62,1735512.6,Aggressive,Retired,Wealth Growth,0,Medium,Low,1.52,6,False,32,3,True,0
+CL0675,25,101066.52,46603.09,Aggressive,Consultant,Education Fund,40,Medium,Medium,2.62,3,False,5,0,True,1
+CL0676,43,78583.33,308407.94,Conservative,Business Owner,Income Generation,22,Medium,Low,4.99,6,True,13,4,True,0
+CL0677,51,46520.7,189715.61,Aggressive,Doctor,Estate Planning,14,High,Low,6.98,3,True,31,1,False,0
+CL0678,51,34958.51,186821.87,Moderate,Retired,Home Purchase,14,Low,Low,2.62,6,True,17,1,True,0
+CL0679,60,61074.94,29511.87,Conservative,Retired,Retirement,5,Medium,Low,7.79,3,True,29,2,False,0
+CL0680,31,62666.61,419091.67,Aggressive,Executive,Income Generation,34,Low,Low,9.54,1,False,11,4,False,0
+CL0681,41,77295.36,24129.89,Aggressive,Business Owner,Retirement,24,Low,Low,2.34,12,True,21,1,False,0
+CL0682,68,33173.74,40863.1,Conservative,Consultant,Retirement,0,Medium,Low,2.32,6,True,10,3,False,0
+CL0683,45,22224.3,16218.26,Moderate,Business Owner,Estate Planning,20,Low,Low,7.44,1,False,23,2,True,0
+CL0684,67,50004.16,343532.71,Conservative,Manager,Retirement,0,Low,Low,3.62,3,True,35,0,True,0
+CL0685,70,60551.92,10582.16,Conservative,Engineer,Income Generation,0,Low,Low,2.61,6,True,39,1,True,0
+CL0686,64,141895.61,188379.41,Moderate,Business Owner,Wealth Growth,1,High,Medium,4.4,3,True,14,2,True,0
+CL0687,37,48238.23,62883.28,Very Aggressive,Manager,Wealth Growth,28,Low,Low,3.19,1,False,17,1,True,2
+CL0688,50,97613.65,144639.02,Conservative,Doctor,Home Purchase,15,High,Medium,9.54,6,False,29,3,False,0
+CL0689,27,96000.08,71024.7,Moderate,Business Owner,Home Purchase,38,Low,Medium,4.55,6,True,7,1,False,2
+CL0690,53,30622.26,451347.71,Moderate,Business Owner,Wealth Growth,12,Medium,Low,8.94,12,True,31,2,True,2
+CL0691,39,38793.67,125956.02,Conservative,Retired,Wealth Growth,26,Low,Low,4.42,3,False,17,1,False,1
+CL0692,67,46329.43,292533.86,Conservative,Manager,Retirement,0,Low,Low,8.12,3,True,6,2,True,0
+CL0693,45,32640.69,67166.7,Moderate,Lawyer,Wealth Growth,20,Low,Low,7.95,1,True,25,4,False,1
+CL0694,52,75127.41,153537.03,Aggressive,Teacher,Home Purchase,13,Medium,Low,3.61,3,False,32,1,True,1
+CL0695,56,96353.47,21328.53,Aggressive,Lawyer,Wealth Growth,9,Low,Medium,4.47,6,False,2,0,False,0
+CL0696,27,112682.39,272611.61,Aggressive,Doctor,Estate Planning,38,Low,Medium,7.01,3,True,6,1,False,1
+CL0697,61,40089.27,88826.43,Conservative,Engineer,Wealth Growth,4,Low,Low,5.68,3,True,39,3,True,0
+CL0698,65,37425.27,218821.91,Conservative,Engineer,Income Generation,0,Low,Low,6.21,3,False,19,3,True,0
+CL0699,26,21286.16,181185.08,Aggressive,Business Owner,Home Purchase,39,Low,Low,3.82,12,True,3,1,True,1
+CL0700,73,69976.99,65214.02,Conservative,Retired,Retirement,0,Medium,Low,2.86,6,True,36,0,True,0
+CL0701,71,42768.08,360558.43,Moderate,Teacher,Income Generation,0,High,Low,4.11,3,False,12,2,True,0
+CL0702,33,36675.46,1498622.33,Moderate,Engineer,Wealth Growth,32,Low,Low,1.16,6,True,13,2,True,1
+CL0703,29,45233.93,86364.04,Moderate,Executive,Home Purchase,36,Low,Low,7.73,12,True,9,3,True,1
+CL0704,28,108295.33,5311.93,Very Aggressive,Doctor,Estate Planning,37,Medium,Medium,4.14,3,True,8,4,False,1
+CL0705,25,66038.53,79033.1,Very Aggressive,Doctor,Education Fund,40,Low,Low,7.53,6,False,2,2,False,0
+CL0706,32,41896.91,669377.32,Moderate,Consultant,Income Generation,33,Low,Low,8.14,6,True,12,3,True,2
+CL0707,44,111477.46,815040.08,Conservative,Analyst,Home Purchase,21,Low,Medium,1.71,12,True,2,0,True,3
+CL0708,59,50347.67,116078.64,Aggressive,Doctor,Education Fund,6,Medium,Low,8.11,6,True,13,2,False,0
+CL0709,51,84048.01,104285.94,Aggressive,Analyst,Wealth Growth,14,Low,Medium,5.52,3,True,31,7,True,0
+CL0710,39,90261.06,54512.65,Very Aggressive,Manager,Retirement,26,High,Medium,9.92,12,False,12,2,False,0
+CL0711,52,65953.37,174840.65,Conservative,Analyst,Income Generation,13,Medium,Low,8.77,3,False,2,2,False,3
+CL0712,65,30171.38,682689.07,Conservative,Consultant,Estate Planning,0,Low,Low,7.92,3,True,19,1,True,0
+CL0713,47,55255.34,83588.12,Aggressive,Engineer,Retirement,18,Medium,Low,4.81,3,True,22,1,False,2
+CL0714,47,43624.66,79098.32,Very Aggressive,Consultant,Education Fund,18,High,Low,7.73,12,True,27,2,True,1
+CL0715,56,103052.25,108014.85,Conservative,Executive,Estate Planning,9,Low,Medium,1.27,12,True,16,0,False,2
+CL0716,41,86915.02,121599.95,Moderate,Doctor,Education Fund,24,Medium,Medium,1.18,1,False,21,0,True,4
+CL0717,42,57864.1,50061.84,Aggressive,Consultant,Retirement,23,High,Low,7.74,1,True,22,0,False,0
+CL0718,39,35153.5,126242.57,Very Aggressive,Doctor,Income Generation,26,Low,Low,6.12,3,False,19,1,True,3
+CL0719,69,83705.6,382313.76,Aggressive,Manager,Wealth Growth,0,Low,Medium,4.26,1,False,39,1,True,0
+CL0720,34,57270.66,71220.15,Moderate,Doctor,Wealth Growth,31,Low,Low,8.47,6,False,14,2,False,2
+CL0721,70,33108.27,669386.16,Conservative,Lawyer,Home Purchase,0,Medium,Low,9.53,6,False,17,4,True,0
+CL0722,60,73511.83,132580.26,Moderate,Manager,Home Purchase,5,Low,Low,7.87,3,False,8,1,False,0
+CL0723,62,76116.23,149140.18,Moderate,Retired,Education Fund,3,Medium,Low,9.43,12,True,34,0,False,0
+CL0724,37,69589.89,408851.83,Aggressive,Manager,Home Purchase,28,Low,Low,9.86,12,False,17,2,False,3
+CL0725,70,128754.58,243897.85,Moderate,Lawyer,Education Fund,0,Low,Medium,1.01,12,False,16,4,True,0
+CL0726,72,142636.96,228144.41,Conservative,Analyst,Home Purchase,0,Medium,Medium,7.33,1,False,22,5,True,0
+CL0727,28,52303.28,30707.55,Conservative,Executive,Retirement,37,High,Low,6.3,1,True,8,1,False,1
+CL0728,41,30698.56,588116.05,Moderate,Doctor,Estate Planning,24,Low,Low,9.81,12,True,10,1,True,1
+CL0729,32,36536.5,387567.59,Moderate,Analyst,Estate Planning,33,Medium,Low,3.88,1,True,12,1,False,0
+CL0730,73,67446.21,59342.07,Conservative,Business Owner,Education Fund,0,Medium,Low,1.18,1,False,22,1,False,0
+CL0731,26,70202.05,606041.17,Aggressive,Consultant,Wealth Growth,39,High,Low,3.09,1,True,6,4,True,0
+CL0732,32,54929.87,383723.71,Aggressive,Executive,Income Generation,33,Medium,Low,8.06,6,False,4,1,True,1
+CL0733,52,29123.45,95833.68,Conservative,Consultant,Education Fund,13,High,Low,8.51,12,False,18,3,True,0
+CL0734,32,112182.59,5541.76,Moderate,Executive,Estate Planning,33,Medium,Medium,3.18,6,False,12,4,True,1
+CL0735,64,38158.34,97538.2,Conservative,Doctor,Income Generation,1,Low,Low,4.81,1,False,1,0,False,0
+CL0736,72,137281.1,118249.95,Very Aggressive,Executive,Income Generation,0,Medium,Medium,3.2,3,True,35,2,False,0
+CL0737,32,45752.91,284854.42,Conservative,Lawyer,Income Generation,33,Medium,Low,9.78,3,False,7,4,True,0
+CL0738,47,37123.33,62853.72,Aggressive,Teacher,Estate Planning,18,High,Low,6.68,3,False,1,1,True,2
+CL0739,69,53124.74,74533.86,Conservative,Consultant,Retirement,0,Low,Low,4.28,3,True,36,2,False,0
+CL0740,51,35411.12,449253.31,Conservative,Doctor,Retirement,14,Low,Low,9.42,3,True,30,2,False,3
+CL0741,59,55400.8,89763.96,Aggressive,Doctor,Education Fund,6,Medium,Low,8.01,3,True,27,0,False,0
+CL0742,45,36986.26,16018.86,Moderate,Doctor,Estate Planning,20,Low,Low,9.33,12,False,25,0,True,0
+CL0743,54,47747.52,200146.17,Aggressive,Retired,Wealth Growth,11,High,Low,6.19,3,True,34,2,True,2
+CL0744,54,75665.38,221612.42,Conservative,Analyst,Retirement,11,High,Low,3.79,12,True,21,1,False,1
+CL0745,57,67173.24,32358.47,Moderate,Manager,Home Purchase,8,High,Low,1.26,3,False,26,1,True,2
+CL0746,48,52783.39,145956.85,Conservative,Analyst,Income Generation,17,High,Low,9.98,12,True,28,3,False,2
+CL0747,32,24734.01,5905370.12,Aggressive,Doctor,Education Fund,33,Medium,Low,1.96,12,True,12,0,False,1
+CL0748,28,81370.9,973259.23,Conservative,Retired,Estate Planning,37,Medium,Medium,4.45,3,True,8,2,True,2
+CL0749,27,143764.24,691369.08,Conservative,Executive,Estate Planning,38,Low,Medium,8.16,3,False,7,3,True,4
+CL0750,42,82792.36,154656.11,Aggressive,Engineer,Income Generation,23,Low,Medium,4.6,12,True,22,3,False,1
+CL0751,46,65711.76,594599.2,Very Aggressive,Manager,Income Generation,19,Low,Low,3.66,12,False,2,1,False,1
+CL0752,59,26209.54,519357.62,Aggressive,Retired,Retirement,6,High,Low,3.91,6,False,4,1,True,1
+CL0753,58,111561.92,452893.88,Moderate,Manager,Home Purchase,7,Low,Medium,2.3,1,False,38,2,True,0
+CL0754,49,52243.45,1816318.22,Very Aggressive,Business Owner,Wealth Growth,16,Medium,Low,9.57,1,False,10,2,True,0
+CL0755,33,32455.95,9526.69,Conservative,Consultant,Wealth Growth,32,Low,Low,5.68,6,True,13,0,True,1
+CL0756,70,50940.63,224711.99,Moderate,Doctor,Income Generation,0,Low,Low,3.65,12,True,19,2,True,0
+CL0757,73,65231.97,329231.86,Conservative,Analyst,Income Generation,0,Low,Low,1.08,12,False,3,1,True,0
+CL0758,69,191190.71,58167.53,Moderate,Doctor,Income Generation,0,Low,Medium,1.59,1,True,9,2,False,0
+CL0759,49,23001.94,342449.05,Moderate,Manager,Wealth Growth,16,Medium,Low,5.45,12,True,6,5,True,2
+CL0760,54,63845.77,80052.22,Moderate,Executive,Home Purchase,11,Low,Low,1.81,1,True,34,1,True,0
+CL0761,27,107484.01,995330.62,Aggressive,Manager,Home Purchase,38,Low,Medium,4.44,3,True,7,3,False,0
+CL0762,56,64098.91,163891.54,Moderate,Analyst,Retirement,9,Medium,Low,4.53,3,True,2,2,True,0
+CL0763,67,64498.05,132520.47,Conservative,Manager,Estate Planning,0,High,Low,5.25,1,False,37,1,False,0
+CL0764,71,72270.94,90380.68,Moderate,Lawyer,Retirement,0,Low,Low,3.29,3,True,22,2,True,0
+CL0765,69,32081.89,39772.52,Aggressive,Teacher,Income Generation,0,Low,Low,9.67,3,False,29,3,False,0
+CL0766,48,59747.28,404039.92,Conservative,Lawyer,Income Generation,17,Low,Low,6.16,12,False,17,2,True,2
+CL0767,29,92546.05,281739.92,Aggressive,Retired,Retirement,36,High,Medium,7.46,12,True,1,2,True,0
+CL0768,46,67301.15,658677.33,Moderate,Teacher,Wealth Growth,19,High,Low,4.89,3,True,26,5,False,0
+CL0769,33,35546.88,9577.86,Moderate,Manager,Estate Planning,32,Medium,Low,1.66,6,True,7,4,True,0
+CL0770,64,48193.71,1193633.08,Conservative,Executive,Retirement,1,Low,Low,1.64,3,True,2,3,False,0
+CL0771,52,44555.0,261208.46,Conservative,Teacher,Estate Planning,13,Low,Low,1.45,1,False,5,3,False,0
+CL0772,65,38451.12,76895.18,Conservative,Engineer,Retirement,0,Low,Low,7.11,1,True,20,3,True,0
+CL0773,57,29770.04,851017.75,Aggressive,Analyst,Wealth Growth,8,Medium,Low,6.49,1,False,13,2,True,0
+CL0774,44,67122.98,77828.48,Conservative,Executive,Education Fund,21,High,Low,2.57,1,True,22,3,False,0
+CL0775,70,44033.02,162394.64,Conservative,Consultant,Income Generation,0,High,Low,9.79,12,True,19,2,False,0
+CL0776,26,42443.6,3015160.4,Aggressive,Teacher,Income Generation,39,Low,Low,2.82,3,True,6,3,False,2
+CL0777,49,105480.11,923223.04,Conservative,Lawyer,Estate Planning,16,High,Medium,8.77,1,False,5,2,False,0
+CL0778,70,98201.28,833775.31,Conservative,Retired,Home Purchase,0,Medium,Medium,9.52,6,False,34,0,True,0
+CL0779,40,76117.37,855835.46,Aggressive,Manager,Retirement,25,Medium,Low,2.06,3,True,11,1,False,2
+CL0780,28,62952.85,2174026.42,Moderate,Engineer,Wealth Growth,37,Low,Low,1.96,6,True,8,0,False,2
+CL0781,31,69746.63,419433.83,Aggressive,Teacher,Home Purchase,34,High,Low,5.24,3,True,5,0,False,3
+CL0782,74,106868.89,158531.5,Conservative,Engineer,Estate Planning,0,Low,Medium,3.58,1,False,32,2,True,0
+CL0783,36,60366.35,49794.94,Conservative,Doctor,Income Generation,29,High,Low,1.35,1,False,16,6,False,2
+CL0784,42,54306.47,68099.92,Moderate,Consultant,Estate Planning,23,Medium,Low,7.25,6,False,22,1,False,0
+CL0785,54,57931.86,707590.29,Moderate,Executive,Education Fund,11,Low,Low,5.45,3,True,19,4,True,1
+CL0786,61,50807.06,106232.21,Conservative,Manager,Education Fund,4,High,Low,3.65,3,False,18,0,True,0
+CL0787,68,96332.22,49761.49,Moderate,Executive,Income Generation,0,Low,Medium,1.23,1,True,35,3,True,0
+CL0788,27,82739.49,71587.2,Aggressive,Business Owner,Home Purchase,38,Low,Medium,9.14,12,False,7,0,False,1
+CL0789,74,47117.43,575334.63,Aggressive,Doctor,Income Generation,0,High,Low,4.15,3,False,25,1,False,0
+CL0790,25,134392.84,64569.04,Aggressive,Executive,Retirement,40,High,Medium,3.84,6,False,2,2,True,2
+CL0791,41,108885.52,445191.01,Moderate,Lawyer,Estate Planning,24,High,Medium,7.63,12,False,21,3,True,0
+CL0792,28,66253.86,46286.55,Moderate,Manager,Education Fund,37,High,Low,1.63,12,False,8,5,False,2
+CL0793,55,34082.26,192627.32,Aggressive,Analyst,Estate Planning,10,Medium,Low,9.94,6,True,29,4,True,1
+CL0794,47,58848.28,482560.28,Moderate,Lawyer,Retirement,18,Medium,Low,2.34,1,True,7,0,True,0
+CL0795,69,40020.82,134412.67,Conservative,Business Owner,Education Fund,0,Low,Low,6.67,12,False,27,3,False,0
+CL0796,63,29628.02,21009.38,Conservative,Manager,Retirement,2,Low,Low,2.2,1,False,10,2,True,0
+CL0797,41,51289.69,204926.18,Aggressive,Engineer,Wealth Growth,24,High,Low,1.3,3,True,21,1,False,0
+CL0798,68,47781.35,139112.65,Conservative,Lawyer,Wealth Growth,0,Medium,Low,4.67,1,False,13,3,False,0
+CL0799,47,31894.32,7720.88,Aggressive,Teacher,Income Generation,18,Low,Low,7.92,1,False,12,0,True,1
+CL0800,70,78691.04,410446.45,Very Aggressive,Lawyer,Income Generation,0,Low,Low,8.87,3,True,31,1,False,0
+CL0801,27,15035.11,1135819.34,Very Aggressive,Doctor,Retirement,38,High,Low,4.81,12,False,7,2,False,1
+CL0802,45,69478.47,433919.48,Moderate,Consultant,Estate Planning,20,High,Low,5.58,1,False,11,2,True,0
+CL0803,55,32853.73,898330.97,Aggressive,Executive,Wealth Growth,10,Low,Low,2.05,3,False,35,1,True,0
+CL0804,55,27004.49,792784.05,Moderate,Teacher,Education Fund,10,High,Low,3.79,6,False,4,2,False,1
+CL0805,46,29225.36,269320.79,Conservative,Analyst,Estate Planning,19,Medium,Low,4.75,1,False,12,6,False,3
+CL0806,32,66621.31,24431.61,Very Aggressive,Business Owner,Home Purchase,33,Medium,Low,7.7,3,True,4,1,True,1
+CL0807,74,63587.95,16286.18,Moderate,Analyst,Estate Planning,0,High,Low,7.85,3,False,31,1,True,0
+CL0808,52,36102.21,109789.67,Aggressive,Retired,Retirement,13,Medium,Low,1.4,6,True,17,0,True,1
+CL0809,74,59414.51,51767.52,Moderate,Executive,Estate Planning,0,Low,Low,3.67,12,False,29,2,False,0
+CL0810,53,33564.22,286763.67,Moderate,Engineer,Education Fund,12,Medium,Low,8.89,3,False,6,2,True,0
+CL0811,62,20369.16,104244.16,Conservative,Engineer,Education Fund,3,High,Low,5.98,6,False,17,3,True,0
+CL0812,32,37260.45,52546.49,Moderate,Doctor,Income Generation,33,Medium,Low,4.94,6,True,12,3,False,2
+CL0813,51,35107.82,50345.34,Moderate,Manager,Education Fund,14,High,Low,7.85,3,True,20,2,True,1
+CL0814,46,67767.37,133045.65,Moderate,Manager,Education Fund,19,Low,Low,8.68,1,True,9,0,False,0
+CL0815,28,91995.94,801902.83,Moderate,Executive,Income Generation,37,Low,Medium,9.51,12,False,8,3,True,3
+CL0816,51,63946.14,323206.61,Moderate,Doctor,Education Fund,14,Low,Low,1.42,1,False,3,1,False,0
+CL0817,72,70712.68,318632.65,Conservative,Engineer,Income Generation,0,Medium,Low,3.81,6,True,27,5,True,0
+CL0818,36,52234.03,113489.55,Very Aggressive,Teacher,Home Purchase,29,Low,Low,1.04,12,True,16,1,True,3
+CL0819,42,63536.77,58964.06,Moderate,Consultant,Estate Planning,23,Low,Low,2.97,12,True,22,3,True,0
+CL0820,68,27763.49,51431.24,Conservative,Retired,Retirement,0,Low,Low,7.52,1,True,36,3,False,0
+CL0821,34,107324.14,1094859.51,Aggressive,Executive,Retirement,31,Low,Medium,7.87,6,True,14,4,True,1
+CL0822,44,96734.11,72981.88,Conservative,Business Owner,Education Fund,21,High,Medium,7.08,1,True,7,2,True,1
+CL0823,30,48133.93,588902.81,Moderate,Manager,Education Fund,35,Medium,Low,1.07,1,True,10,1,False,2
+CL0824,72,66725.64,232071.01,Conservative,Analyst,Retirement,0,Medium,Low,3.02,6,False,24,3,False,0
+CL0825,53,37853.99,51475.84,Moderate,Executive,Income Generation,12,Low,Low,6.83,12,True,14,2,False,0
+CL0826,56,111896.47,39063.01,Conservative,Retired,Wealth Growth,9,Low,Medium,7.18,12,False,11,0,True,2
+CL0827,69,36903.59,204150.51,Conservative,Retired,Wealth Growth,0,Low,Low,1.64,12,True,35,2,False,0
+CL0828,53,42618.0,22091.51,Aggressive,Doctor,Home Purchase,12,Medium,Low,5.92,1,True,18,2,False,1
+CL0829,46,47644.98,50983.77,Moderate,Doctor,Home Purchase,19,Low,Low,6.38,3,True,26,3,False,2
+CL0830,72,81884.29,476746.65,Conservative,Analyst,Wealth Growth,0,Low,Medium,3.27,12,True,17,1,False,0
+CL0831,58,32869.59,74406.09,Moderate,Retired,Income Generation,7,Medium,Low,5.92,12,False,26,1,True,1
+CL0832,49,84188.79,165533.69,Moderate,Teacher,Wealth Growth,16,High,Medium,2.62,6,False,14,2,True,1
+CL0833,45,27956.74,86017.52,Aggressive,Doctor,Wealth Growth,20,Low,Low,8.28,1,True,1,1,False,0
+CL0834,31,39622.58,857638.69,Conservative,Lawyer,Wealth Growth,34,High,Low,2.15,1,False,11,2,True,2
+CL0835,38,51444.36,1781941.29,Very Aggressive,Teacher,Home Purchase,27,Low,Low,3.65,12,False,11,1,True,1
+CL0836,64,49864.61,136057.71,Moderate,Teacher,Estate Planning,1,High,Low,6.72,6,True,3,0,False,0
+CL0837,52,41475.66,74336.94,Very Aggressive,Doctor,Wealth Growth,13,Low,Low,8.07,12,True,32,1,True,0
+CL0838,55,118807.33,1614947.03,Moderate,Consultant,Education Fund,10,Low,Medium,5.18,12,True,18,1,True,1
+CL0839,36,100675.39,402062.73,Very Aggressive,Manager,Home Purchase,29,Low,Medium,8.4,12,True,16,0,True,1
+CL0840,74,46682.67,618669.83,Moderate,Consultant,Estate Planning,0,Low,Low,2.57,12,True,29,3,False,0
+CL0841,45,103433.02,44183.04,Very Aggressive,Manager,Estate Planning,20,Low,Medium,1.26,1,True,1,3,True,1
+CL0842,26,55027.19,211065.41,Aggressive,Manager,Income Generation,39,Low,Low,8.32,3,True,6,0,True,1
+CL0843,61,39372.35,37979.87,Conservative,Retired,Wealth Growth,4,High,Low,9.11,3,True,35,1,True,0
+CL0844,39,34730.38,25482.76,Aggressive,Consultant,Retirement,26,Low,Low,3.3,3,False,17,2,True,1
+CL0845,53,44161.19,291671.53,Aggressive,Consultant,Education Fund,12,Medium,Low,1.54,12,True,27,1,True,1
+CL0846,45,15881.64,34276.06,Aggressive,Lawyer,Income Generation,20,Medium,Low,6.8,12,False,25,4,True,1
+CL0847,63,62539.47,48565.02,Aggressive,Manager,Retirement,2,Medium,Low,2.94,6,False,16,5,False,0
+CL0848,32,158979.39,49324.31,Moderate,Retired,Home Purchase,33,Low,Medium,1.09,1,True,12,0,True,0
+CL0849,32,52396.68,239822.63,Conservative,Doctor,Income Generation,33,Low,Low,4.46,6,True,9,3,False,2
+CL0850,33,102648.18,146757.89,Moderate,Consultant,Education Fund,32,Low,Medium,2.19,12,False,13,2,False,0
+CL0851,43,76874.83,63227.54,Aggressive,Engineer,Retirement,22,High,Low,3.7,3,True,8,2,False,1
+CL0852,62,90441.81,200669.59,Conservative,Retired,Income Generation,3,High,Medium,2.18,12,False,39,3,False,0
+CL0853,34,37522.76,178635.46,Aggressive,Doctor,Estate Planning,31,Medium,Low,1.84,1,True,10,4,False,1
+CL0854,32,81195.85,109290.22,Very Aggressive,Doctor,Home Purchase,33,Medium,Medium,6.07,1,True,12,4,False,2
+CL0855,28,84905.31,468182.2,Aggressive,Manager,Home Purchase,37,Medium,Medium,5.09,1,True,8,1,False,0
+CL0856,58,58963.39,657258.2,Conservative,Executive,Education Fund,7,Low,Low,1.0,6,False,33,1,False,1
+CL0857,39,41899.19,145801.89,Aggressive,Manager,Home Purchase,26,Low,Low,5.14,12,False,19,4,True,3
+CL0858,54,102926.6,119274.8,Aggressive,Engineer,Education Fund,11,High,Medium,6.54,3,False,27,0,False,0
+CL0859,62,51390.26,127298.77,Very Aggressive,Manager,Estate Planning,3,Low,Low,8.84,1,True,8,4,True,0
+CL0860,51,78116.97,81900.07,Moderate,Business Owner,Income Generation,14,Low,Low,5.36,3,True,27,4,True,3
+CL0861,40,47716.26,489097.67,Conservative,Manager,Education Fund,25,Medium,Low,4.24,12,False,20,1,False,2
+CL0862,48,92168.83,60109.03,Conservative,Analyst,Wealth Growth,17,Low,Medium,4.48,12,False,17,4,True,0
+CL0863,44,23077.23,884509.95,Moderate,Engineer,Education Fund,21,High,Low,7.52,1,False,4,0,False,2
+CL0864,31,72362.38,133287.64,Moderate,Doctor,Income Generation,34,Medium,Low,1.72,1,False,11,4,False,1
+CL0865,39,74502.26,110649.13,Moderate,Doctor,Home Purchase,26,Low,Low,3.38,1,True,14,3,True,1
+CL0866,26,25962.44,1999128.29,Moderate,Teacher,Retirement,39,Medium,Low,4.05,1,False,6,2,False,1
+CL0867,58,43884.75,2055885.4,Aggressive,Business Owner,Estate Planning,7,Low,Low,6.49,6,True,3,1,True,0
+CL0868,63,69178.03,299716.02,Moderate,Consultant,Education Fund,2,Low,Low,4.64,12,True,38,1,True,0
+CL0869,59,80097.64,206515.31,Moderate,Analyst,Home Purchase,6,Low,Medium,9.8,3,False,6,2,False,1
+CL0870,48,42106.85,1670826.97,Aggressive,Manager,Wealth Growth,17,Low,Low,6.28,1,True,24,0,True,1
+CL0871,34,91405.07,58478.86,Aggressive,Retired,Income Generation,31,Medium,Medium,3.92,6,False,14,1,False,0
+CL0872,56,27921.96,79509.64,Very Aggressive,Lawyer,Education Fund,9,Medium,Low,3.72,12,True,1,7,True,1
+CL0873,70,41849.12,715023.24,Conservative,Executive,Income Generation,0,Medium,Low,9.77,12,True,37,1,False,0
+CL0874,46,37429.25,52276.23,Conservative,Manager,Retirement,19,Low,Low,4.13,3,True,1,1,False,1
+CL0875,45,175988.66,103070.29,Conservative,Retired,Retirement,20,Low,Medium,2.16,12,False,21,1,False,0
+CL0876,52,34856.37,108401.49,Moderate,Retired,Retirement,13,Medium,Low,5.93,12,False,32,4,True,1
+CL0877,72,49485.99,265083.96,Conservative,Analyst,Estate Planning,0,Low,Low,5.62,1,True,4,3,False,0
+CL0878,25,91911.29,1014155.0,Aggressive,Executive,Income Generation,40,Low,Medium,6.34,3,True,5,2,False,0
+CL0879,69,33389.41,636418.32,Moderate,Lawyer,Estate Planning,0,Low,Low,7.86,12,False,23,3,False,0
+CL0880,54,73597.94,2667838.56,Aggressive,Manager,Wealth Growth,11,Low,Low,2.15,3,False,1,2,True,0
+CL0881,27,43399.71,10794.16,Aggressive,Retired,Retirement,38,Low,Low,8.65,1,False,7,1,True,0
+CL0882,28,70086.53,210655.5,Moderate,Manager,Estate Planning,37,High,Low,1.93,12,True,8,1,True,0
+CL0883,63,104999.79,366734.31,Moderate,Teacher,Income Generation,2,Medium,Medium,8.18,12,True,4,4,True,0
+CL0884,53,48861.08,142033.4,Moderate,Lawyer,Estate Planning,12,Medium,Low,2.07,3,True,9,3,False,2
+CL0885,26,26003.66,73879.3,Aggressive,Executive,Wealth Growth,39,Medium,Low,3.63,3,True,6,3,False,1
+CL0886,43,34123.82,43387.02,Moderate,Manager,Estate Planning,22,Low,Low,9.9,6,True,23,1,False,1
+CL0887,54,42738.57,11379.14,Conservative,Doctor,Income Generation,11,Low,Low,5.14,6,False,25,2,False,0
+CL0888,54,140780.09,362556.36,Aggressive,Analyst,Education Fund,11,Low,Medium,1.93,6,False,33,1,True,2
+CL0889,48,33609.13,34902.5,Aggressive,Retired,Wealth Growth,17,Low,Low,8.31,12,True,28,0,True,2
+CL0890,66,59741.25,339991.74,Conservative,Analyst,Retirement,0,Low,Low,8.11,12,True,30,1,True,0
+CL0891,33,34967.51,243750.31,Very Aggressive,Executive,Home Purchase,32,Low,Low,3.53,12,False,5,2,False,1
+CL0892,59,96583.0,960847.74,Conservative,Retired,Retirement,6,Medium,Medium,1.82,6,True,24,1,False,2
+CL0893,67,71337.42,83150.3,Conservative,Retired,Income Generation,0,Low,Low,6.27,12,True,14,2,True,0
+CL0894,74,30364.16,201370.34,Conservative,Teacher,Wealth Growth,0,Medium,Low,7.17,6,False,12,2,True,0
+CL0895,73,122211.01,254150.35,Conservative,Retired,Education Fund,0,High,Medium,4.91,1,False,38,3,False,0
+CL0896,48,52125.76,154517.79,Moderate,Business Owner,Wealth Growth,17,Low,Low,4.38,12,True,6,1,True,0
+CL0897,55,63395.89,163107.41,Aggressive,Teacher,Wealth Growth,10,Low,Low,8.89,6,True,32,2,False,5
+CL0898,31,40636.67,70210.16,Moderate,Doctor,Income Generation,34,Medium,Low,6.45,1,True,11,3,True,0
+CL0899,32,49017.75,298039.95,Conservative,Doctor,Home Purchase,33,Medium,Low,2.9,6,True,12,3,True,0
+CL0900,44,130359.62,218835.71,Aggressive,Analyst,Estate Planning,21,High,Medium,1.15,12,False,2,4,False,0
+CL0901,54,37665.59,46261.35,Moderate,Analyst,Retirement,11,High,Low,8.05,12,False,4,3,True,3
+CL0902,54,46323.65,87416.69,Aggressive,Retired,Home Purchase,11,Low,Low,3.82,1,True,15,0,False,2
+CL0903,30,47967.8,117674.26,Aggressive,Teacher,Home Purchase,35,Medium,Low,6.79,12,False,9,1,False,0
+CL0904,66,101814.55,888095.86,Aggressive,Executive,Wealth Growth,0,Medium,Medium,8.01,1,True,1,4,False,0
+CL0905,38,80822.34,1814971.21,Aggressive,Teacher,Wealth Growth,27,Low,Medium,5.53,1,True,13,2,False,3
+CL0906,56,122432.01,569633.34,Moderate,Manager,Wealth Growth,9,Medium,Medium,3.1,6,False,26,2,True,3
+CL0907,27,18554.74,77897.89,Very Aggressive,Consultant,Retirement,38,Low,Low,6.43,1,False,7,2,True,0
+CL0908,34,60317.75,240683.87,Very Aggressive,Executive,Income Generation,31,Medium,Low,8.87,12,False,14,3,True,1
+CL0909,61,57776.07,1281728.55,Conservative,Business Owner,Education Fund,4,Low,Low,5.84,12,True,10,4,False,0
+CL0910,32,88430.01,43603.52,Conservative,Manager,Income Generation,33,Low,Medium,8.7,3,True,12,5,True,2
+CL0911,67,22044.7,69816.1,Aggressive,Consultant,Wealth Growth,0,Medium,Low,3.89,1,True,34,0,False,0
+CL0912,61,72656.14,467747.0,Moderate,Analyst,Wealth Growth,4,Low,Low,8.95,1,True,35,2,True,0
+CL0913,28,71707.07,580341.15,Aggressive,Lawyer,Education Fund,37,Low,Low,7.45,3,False,8,2,True,0
+CL0914,32,25532.03,147301.94,Aggressive,Business Owner,Income Generation,33,Medium,Low,2.27,3,False,3,2,True,0
+CL0915,34,38814.45,138443.56,Very Aggressive,Manager,Education Fund,31,Medium,Low,1.51,12,False,14,2,True,0
+CL0916,55,68249.84,715691.03,Moderate,Consultant,Income Generation,10,Low,Low,3.94,12,False,19,4,True,0
+CL0917,70,30262.42,152822.34,Aggressive,Executive,Home Purchase,0,Low,Low,1.82,3,True,4,1,True,0
+CL0918,59,64805.32,94819.63,Aggressive,Analyst,Education Fund,6,Low,Low,8.87,12,True,1,1,True,2
+CL0919,36,38857.26,43798.88,Moderate,Teacher,Wealth Growth,29,High,Low,6.28,6,True,16,1,True,2
+CL0920,50,69605.74,55670.82,Conservative,Manager,Wealth Growth,15,Low,Low,4.51,1,True,14,4,False,1
+CL0921,25,40785.47,28320.76,Moderate,Lawyer,Retirement,40,Low,Low,4.88,1,False,5,1,False,1
+CL0922,51,27060.09,387097.68,Moderate,Consultant,Income Generation,14,Low,Low,1.5,1,False,5,2,True,1
+CL0923,70,82721.8,198617.28,Conservative,Analyst,Retirement,0,Medium,Medium,1.21,3,False,23,1,False,0
+CL0924,68,29180.13,228797.55,Moderate,Analyst,Retirement,0,High,Low,5.13,3,False,15,5,True,0
+CL0925,36,27702.03,182051.09,Aggressive,Lawyer,Retirement,29,High,Low,5.75,6,True,16,3,True,2
+CL0926,64,51453.0,587743.15,Moderate,Teacher,Income Generation,1,Medium,Low,8.46,6,False,9,1,False,0
+CL0927,67,162734.92,45924.03,Moderate,Consultant,Home Purchase,0,Medium,Medium,2.85,12,True,25,2,True,0
+CL0928,33,67560.41,144226.36,Aggressive,Teacher,Education Fund,32,Medium,Low,5.66,6,False,13,3,True,0
+CL0929,39,123917.93,1554886.91,Very Aggressive,Doctor,Wealth Growth,26,Medium,Medium,9.01,1,True,9,1,False,1
+CL0930,43,84674.32,172912.91,Aggressive,Consultant,Income Generation,22,Medium,Medium,7.4,1,False,23,2,True,0
+CL0931,41,115622.75,128247.46,Moderate,Engineer,Education Fund,24,Low,Medium,6.92,3,True,5,0,True,0
+CL0932,52,95706.9,354492.93,Aggressive,Engineer,Education Fund,13,Low,Medium,1.99,6,True,13,1,True,0
+CL0933,68,43434.82,21613.05,Moderate,Analyst,Income Generation,0,High,Low,9.04,12,True,15,0,True,0
+CL0934,56,76773.8,44716.69,Conservative,Business Owner,Education Fund,9,Medium,Low,6.11,3,False,1,0,False,0
+CL0935,45,77965.21,64723.35,Conservative,Doctor,Income Generation,20,Medium,Low,1.84,12,False,15,2,True,0
+CL0936,34,112111.04,197943.17,Moderate,Business Owner,Retirement,31,High,Medium,9.41,6,False,4,4,False,0
+CL0937,46,49835.79,101875.73,Moderate,Retired,Retirement,19,Medium,Low,7.65,1,True,19,2,False,2
+CL0938,44,57136.33,164566.89,Conservative,Retired,Wealth Growth,21,Low,Low,2.67,1,False,1,2,True,1
+CL0939,42,103077.88,277870.88,Moderate,Teacher,Retirement,23,Medium,Medium,9.58,12,True,12,1,False,3
+CL0940,27,45831.93,181863.84,Aggressive,Lawyer,Education Fund,38,Low,Low,1.29,12,True,7,1,False,0
+CL0941,42,54914.17,186737.92,Moderate,Teacher,Estate Planning,23,Medium,Low,3.42,12,False,22,1,True,1
+CL0942,27,40643.69,85894.23,Aggressive,Consultant,Education Fund,38,Medium,Low,3.04,6,True,7,2,True,3
+CL0943,26,47792.78,14734.59,Moderate,Manager,Retirement,39,Low,Low,2.81,6,True,1,3,True,1
+CL0944,48,144131.17,134451.43,Moderate,Doctor,Retirement,17,Low,Medium,6.89,6,True,7,0,True,1
+CL0945,63,65451.86,134337.21,Conservative,Lawyer,Wealth Growth,2,High,Low,8.63,12,True,30,0,True,0
+CL0946,57,40205.52,27786.6,Conservative,Teacher,Home Purchase,8,Low,Low,7.54,12,True,23,4,True,0
+CL0947,51,54945.37,136494.81,Very Aggressive,Manager,Home Purchase,14,Low,Low,5.84,12,False,26,1,False,2
+CL0948,48,42674.41,497408.18,Moderate,Executive,Retirement,17,Medium,Low,5.98,1,True,28,4,True,1
+CL0949,38,43731.97,127991.61,Aggressive,Lawyer,Wealth Growth,27,Medium,Low,8.65,12,False,17,1,True,1
+CL0950,25,27201.24,163751.36,Aggressive,Lawyer,Retirement,40,Low,Low,6.85,3,False,5,2,True,1
+CL0951,65,96424.7,283755.82,Conservative,Engineer,Wealth Growth,0,Low,Medium,9.84,3,False,9,1,True,0
+CL0952,27,39610.03,43897.72,Very Aggressive,Executive,Estate Planning,38,Medium,Low,2.31,3,True,7,5,True,0
+CL0953,41,26057.97,46238.87,Moderate,Manager,Education Fund,24,Medium,Low,2.09,3,True,8,2,True,0
+CL0954,52,31267.62,105111.2,Conservative,Doctor,Retirement,13,Low,Low,3.24,6,True,29,5,True,3
+CL0955,53,47156.72,45796.48,Moderate,Consultant,Home Purchase,12,Low,Low,8.11,1,False,13,1,True,1
+CL0956,50,65560.99,87074.74,Very Aggressive,Analyst,Retirement,15,Low,Low,8.54,3,True,25,1,False,2
+CL0957,26,49279.75,157189.78,Moderate,Analyst,Home Purchase,39,Medium,Low,7.73,1,False,6,0,True,2
+CL0958,66,90603.81,17307.99,Conservative,Business Owner,Estate Planning,0,Medium,Medium,1.46,6,True,35,2,True,0
+CL0959,64,35131.9,60891.67,Conservative,Teacher,Income Generation,1,Low,Low,8.29,12,True,3,2,True,0
+CL0960,38,52383.21,278757.05,Very Aggressive,Executive,Retirement,27,Medium,Low,1.18,1,False,5,3,True,0
+CL0961,26,113236.24,433290.06,Conservative,Manager,Income Generation,39,Medium,Medium,6.3,3,True,6,3,False,1
+CL0962,58,76856.08,68060.79,Moderate,Business Owner,Home Purchase,7,Low,Low,3.78,12,False,27,3,False,3
+CL0963,64,46930.19,11371.54,Conservative,Executive,Wealth Growth,1,Low,Low,6.84,6,False,33,4,True,0
+CL0964,29,70829.98,296598.72,Very Aggressive,Doctor,Home Purchase,36,Low,Low,8.53,12,False,9,2,True,0
+CL0965,49,52123.92,296007.13,Moderate,Retired,Retirement,16,Low,Low,4.49,12,False,29,3,True,0
+CL0966,32,52669.27,471121.65,Aggressive,Analyst,Home Purchase,33,High,Low,2.7,12,True,12,2,False,1
+CL0967,57,46970.7,42985.98,Aggressive,Analyst,Home Purchase,8,Medium,Low,6.23,3,True,4,1,True,1
+CL0968,63,62232.26,8735.34,Conservative,Analyst,Retirement,2,High,Low,6.15,3,False,8,0,False,0
+CL0969,30,63753.07,130892.19,Very Aggressive,Executive,Education Fund,35,Medium,Low,7.15,3,True,9,2,True,1
+CL0970,36,80825.75,312140.46,Very Aggressive,Engineer,Estate Planning,29,Medium,Medium,3.21,1,True,4,5,True,1
+CL0971,44,26713.17,3001797.06,Very Aggressive,Executive,Income Generation,21,Low,Low,3.43,6,False,10,0,False,3
+CL0972,43,26075.14,27000.57,Moderate,Lawyer,Estate Planning,22,Low,Low,3.27,3,True,21,2,False,0
+CL0973,25,88222.83,240177.1,Aggressive,Engineer,Income Generation,40,Low,Medium,9.47,3,True,5,2,False,1
+CL0974,69,49571.55,182728.87,Conservative,Doctor,Income Generation,0,Medium,Low,7.64,1,True,11,3,False,0
+CL0975,68,61273.69,399801.45,Moderate,Business Owner,Estate Planning,0,Medium,Low,3.83,6,False,38,1,True,0
+CL0976,58,33551.22,20539.44,Very Aggressive,Doctor,Home Purchase,7,Low,Low,1.26,3,True,12,4,True,0
+CL0977,53,46209.14,85315.84,Moderate,Retired,Wealth Growth,12,Low,Low,1.17,6,False,21,2,False,1
+CL0978,45,30193.83,70848.95,Conservative,Engineer,Income Generation,20,Low,Low,8.68,12,False,7,3,False,1
+CL0979,45,188690.3,760810.45,Aggressive,Analyst,Income Generation,20,Low,Medium,3.0,6,True,15,2,True,0
+CL0980,68,69753.52,2306552.52,Moderate,Teacher,Estate Planning,0,Low,Low,3.18,3,True,9,3,True,0
+CL0981,55,41333.09,429032.29,Moderate,Consultant,Estate Planning,10,Medium,Low,5.24,6,True,26,3,True,0
+CL0982,41,76226.39,726631.65,Conservative,Consultant,Estate Planning,24,Medium,Low,1.5,6,True,11,1,True,0
+CL0983,74,69153.42,35801.04,Very Aggressive,Teacher,Wealth Growth,0,Low,Low,8.15,1,True,14,1,False,0
+CL0984,73,34353.5,23944.23,Moderate,Doctor,Estate Planning,0,Low,Low,8.79,6,True,23,4,False,0
+CL0985,70,51104.66,359696.75,Conservative,Consultant,Retirement,0,Low,Low,3.85,6,False,18,1,True,0
+CL0986,72,33500.62,106312.76,Moderate,Lawyer,Wealth Growth,0,Low,Low,2.97,3,True,14,0,False,0
+CL0987,70,39550.75,331003.83,Aggressive,Engineer,Wealth Growth,0,High,Low,2.47,3,False,23,0,False,0
+CL0988,57,65333.42,315992.81,Moderate,Engineer,Income Generation,8,Low,Low,8.74,12,True,18,3,True,1
+CL0989,40,116958.49,158664.06,Aggressive,Lawyer,Home Purchase,25,High,Medium,2.27,1,False,6,2,False,1
+CL0990,74,84487.29,338298.96,Aggressive,Executive,Home Purchase,0,High,Medium,4.65,12,False,17,2,True,0
+CL0991,74,49052.87,960010.85,Aggressive,Consultant,Income Generation,0,Medium,Low,9.37,1,False,10,3,False,0
+CL0992,37,62406.98,287220.07,Very Aggressive,Engineer,Estate Planning,28,High,Low,9.05,1,True,15,3,True,1
+CL0993,72,70639.63,38135.52,Conservative,Business Owner,Income Generation,0,Low,Low,5.4,1,False,32,1,False,0
+CL0994,52,33807.35,187926.7,Conservative,Retired,Retirement,13,High,Low,1.07,6,True,17,2,True,1
+CL0995,27,60942.48,44176.45,Moderate,Retired,Income Generation,38,Low,Low,4.84,12,False,7,1,False,1
+CL0996,45,34114.93,242985.35,Conservative,Doctor,Income Generation,20,Low,Low,5.59,12,True,5,1,False,3
+CL0997,36,56722.04,116647.66,Aggressive,Executive,Education Fund,29,Medium,Low,6.89,6,True,1,2,True,0
+CL0998,30,41190.15,230957.9,Moderate,Consultant,Education Fund,35,High,Low,7.03,3,True,10,3,False,2
+CL0999,72,41394.7,27840.85,Conservative,Retired,Wealth Growth,0,Low,Low,5.69,12,False,26,2,False,0
+CL1000,43,82907.26,1196154.23,Conservative,Consultant,Estate Planning,22,Low,Medium,1.98,1,False,4,1,False,0

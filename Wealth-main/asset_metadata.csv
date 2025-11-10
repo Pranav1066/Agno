@@ -1,0 +1,51 @@
+asset_id,asset_name,asset_type,sector,expected_annual_return,annual_volatility,beta,expense_ratio
+ASSET001,Consumer Staples International Stock 1,International Stock,Utilities,0.0662,0.2187,1.246,0.0096
+ASSET002,Healthcare Corporate Bond 2,Corporate Bond,Industrials,0.0325,0.0975,1.235,0.0014
+ASSET003,Industrials Mid Cap Stock 3,Mid Cap Stock,Real Estate,0.1047,0.1548,1.15,0.0036
+ASSET004,Utilities Small Cap Stock 4,Small Cap Stock,Consumer Discretionary,0.1018,0.212,1.373,0.0054
+ASSET005,Healthcare REIT 5,REIT,Healthcare,0.0886,0.1572,1.417,0.0118
+ASSET006,Consumer Discretionary REIT 6,REIT,Consumer Discretionary,0.0773,0.2433,0.857,0.01
+ASSET007,Real Estate International Stock 7,International Stock,Industrials,0.1046,0.1546,1.459,0.0055
+ASSET008,Materials Small Cap Stock 8,Small Cap Stock,Consumer Staples,0.0714,0.3201,1.203,0.0018
+ASSET009,Technology International Stock 9,International Stock,Consumer Staples,0.067,0.293,0.575,0.0138
+ASSET010,Consumer Discretionary Commodity 10,Commodity,Technology,0.0671,0.2671,0.863,0.0078
+ASSET011,Industrials Mid Cap Stock 11,Mid Cap Stock,Consumer Staples,0.0817,0.3067,1.475,0.009
+ASSET012,Finance Emerging Market 12,Emerging Market,Technology,0.0523,0.2446,1.153,0.0104
+ASSET013,Real Estate Small Cap Stock 13,Small Cap Stock,Materials,0.1011,0.1554,1.399,0.0054
+ASSET014,Finance Large Cap Stock 14,Large Cap Stock,Healthcare,0.1046,0.302,1.151,0.0062
+ASSET015,Consumer Staples Government Bond 15,Government Bond,Consumer Staples,0.0383,0.0328,1.262,0.0019
+ASSET016,Real Estate Commodity 16,Commodity,Technology,0.0498,0.2207,1.337,0.0085
+ASSET017,Materials Small Cap Stock 17,Small Cap Stock,Consumer Staples,0.1015,0.2865,1.342,0.0024
+ASSET018,Materials REIT 18,REIT,Healthcare,0.0898,0.1948,0.531,0.0034
+ASSET019,Utilities Small Cap Stock 19,Small Cap Stock,Consumer Staples,0.0761,0.1645,0.855,0.0009
+ASSET020,Consumer Staples Commodity 20,Commodity,Consumer Discretionary,0.0577,0.2423,0.787,0.0137
+ASSET021,Healthcare Government Bond 21,Government Bond,Technology,0.0351,0.0488,1.098,0.0034
+ASSET022,Materials Small Cap Stock 22,Small Cap Stock,Utilities,0.0645,0.1542,1.452,0.011
+ASSET023,Utilities Commodity 23,Commodity,Healthcare,0.07,0.3962,1.432,0.0112
+ASSET024,Consumer Discretionary Corporate Bond 24,Corporate Bond,Materials,0.0408,0.0536,0.604,0.0088
+ASSET025,Real Estate Government Bond 25,Government Bond,Consumer Discretionary,0.0373,0.0967,0.943,0.0105
+ASSET026,Energy International Stock 26,International Stock,Healthcare,0.0945,0.1854,1.092,0.0083
+ASSET027,Healthcare Small Cap Stock 27,Small Cap Stock,Materials,0.0896,0.2527,0.664,0.0072
+ASSET028,Materials Small Cap Stock 28,Small Cap Stock,Healthcare,0.0963,0.2479,0.989,0.0016
+ASSET029,Consumer Staples REIT 29,REIT,Healthcare,0.0757,0.1617,0.919,0.0091
+ASSET030,Utilities Emerging Market 30,Emerging Market,Consumer Discretionary,0.0732,0.2318,0.515,0.007
+ASSET031,Finance Corporate Bond 31,Corporate Bond,Finance,0.033,0.0686,1.333,0.0121
+ASSET032,Utilities REIT 32,REIT,Energy,0.073,0.2414,0.61,0.0097
+ASSET033,Energy Mid Cap Stock 33,Mid Cap Stock,Finance,0.1003,0.286,0.765,0.0053
+ASSET034,Materials Government Bond 34,Government Bond,Technology,0.0365,0.044,0.52,0.0087
+ASSET035,Utilities REIT 35,REIT,Real Estate,0.084,0.2054,0.647,0.0127
+ASSET036,Materials REIT 36,REIT,Utilities,0.0744,0.2359,0.95,0.0085
+ASSET037,Real Estate Small Cap Stock 37,Small Cap Stock,Healthcare,0.1138,0.21,0.682,0.007
+ASSET038,Consumer Discretionary Mid Cap Stock 38,Mid Cap Stock,Industrials,0.0747,0.2556,0.775,0.013
+ASSET039,Utilities International Stock 39,International Stock,Industrials,0.0964,0.15,1.305,0.0053
+ASSET040,Real Estate Commodity 40,Commodity,Healthcare,0.046,0.2766,1.13,0.0069
+ASSET041,Consumer Staples Small Cap Stock 41,Small Cap Stock,Healthcare,0.0977,0.1794,1.47,0.0111
+ASSET042,Materials International Stock 42,International Stock,Utilities,0.075,0.2948,1.075,0.0021
+ASSET043,Finance REIT 43,REIT,Utilities,0.0753,0.1254,1.309,0.0085
+ASSET044,Finance Small Cap Stock 44,Small Cap Stock,Industrials,0.079,0.1753,0.984,0.0081
+ASSET045,Technology Emerging Market 45,Emerging Market,Healthcare,0.0651,0.394,0.935,0.0064
+ASSET046,Finance Emerging Market 46,Emerging Market,Consumer Discretionary,0.0485,0.3654,0.656,0.0055
+ASSET047,Finance Small Cap Stock 47,Small Cap Stock,Consumer Staples,0.1035,0.1531,0.789,0.0098
+ASSET048,Consumer Staples Government Bond 48,Government Bond,Utilities,0.0256,0.0512,0.986,0.0066
+ASSET049,Healthcare Corporate Bond 49,Corporate Bond,Consumer Discretionary,0.0232,0.0957,0.544,0.0114
+ASSET050,Utilities Government Bond 50,Government Bond,Consumer Discretionary,0.0221,0.0627,0.675,0.0025

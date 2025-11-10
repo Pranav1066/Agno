@@ -1,0 +1,21 @@
+"""Configuration package for WealthWise AI"""
+
+from .settings import (
+    GOOGLE_API_KEY,
+    GEMINI_FLASH_EXP,
+    GEMINI_FLASH,
+    GEMINI_PRO,
+    RISK_THRESHOLDS,
+    REBALANCE_THRESHOLDS,
+    PORTFOLIO_CONSTRAINTS
+)
+
+__all__ = [
+    'GOOGLE_API_KEY',
+    'GEMINI_FLASH_EXP',
+    'GEMINI_FLASH',
+    'GEMINI_PRO',
+    'RISK_THRESHOLDS',
+    'REBALANCE_THRESHOLDS',
+    'PORTFOLIO_CONSTRAINTS'
+]
